@@ -16133,6 +16133,839 @@
         "api": 20994,
         "mcp": 1748
       }
+    },
+    {
+      "week_starting": "2026-11-23",
+      "week_ending": "2026-11-29",
+      "fetched_at": "2026-11-30T14:45:18Z",
+      "days_found": 7,
+      "days_expected": 7,
+      "total_searches": 15863,
+      "unique_terms": 3455,
+      "unmet_terms": 1842,
+      "top_queries": [
+        {
+          "q": "Black boxes",
+          "n": 56
+        },
+        {
+          "q": "Braking systems",
+          "n": 28
+        },
+        {
+          "q": "Governance",
+          "n": 23
+        },
+        {
+          "q": "Legal",
+          "n": 17
+        },
+        {
+          "q": "API Governance",
+          "n": 12
+        },
+        {
+          "q": "Authoring Tool",
+          "n": 12
+        },
+        {
+          "q": "OpenAPI",
+          "n": 12
+        },
+        {
+          "q": "GET",
+          "n": 11
+        },
+        {
+          "q": "APIs",
+          "n": 10
+        },
+        {
+          "q": "Salesforce",
+          "n": 10
+        },
+        {
+          "q": "2xx",
+          "n": 9
+        },
+        {
+          "q": "AI Agents",
+          "n": 9
+        },
+        {
+          "q": "Data Visualization",
+          "n": 9
+        },
+        {
+          "q": "Evangelist",
+          "n": 9
+        },
+        {
+          "q": "gateways",
+          "n": 9
+        },
+        {
+          "q": "OAuth",
+          "n": 9
+        },
+        {
+          "q": "Problems",
+          "n": 9
+        },
+        {
+          "q": "Properties",
+          "n": 9
+        },
+        {
+          "q": "Visual Anthropology",
+          "n": 9
+        },
+        {
+          "q": "APIs.json",
+          "n": 8
+        },
+        {
+          "q": "break glass",
+          "n": 8
+        },
+        {
+          "q": "Comparisons",
+          "n": 8
+        },
+        {
+          "q": "Default",
+          "n": 8
+        },
+        {
+          "q": "Demonstrating",
+          "n": 8
+        },
+        {
+          "q": "Event Management",
+          "n": 8
+        },
+        {
+          "q": "Federal Government",
+          "n": 8
+        },
+        {
+          "q": "Financial Data",
+          "n": 8
+        },
+        {
+          "q": "Flink",
+          "n": 8
+        },
+        {
+          "q": "gRPC",
+          "n": 8
+        },
+        {
+          "q": "Kin Score",
+          "n": 8
+        },
+        {
+          "q": "Management",
+          "n": 8
+        },
+        {
+          "q": "Platform",
+          "n": 8
+        },
+        {
+          "q": "Portal",
+          "n": 8
+        },
+        {
+          "q": "review",
+          "n": 8
+        },
+        {
+          "q": "Schema",
+          "n": 8
+        },
+        {
+          "q": "4xx",
+          "n": 7
+        },
+        {
+          "q": "accidental excellence",
+          "n": 7
+        },
+        {
+          "q": "Adoption",
+          "n": 7
+        },
+        {
+          "q": "agents",
+          "n": 7
+        },
+        {
+          "q": "bank",
+          "n": 7
+        },
+        {
+          "q": "Components",
+          "n": 7
+        },
+        {
+          "q": "Data",
+          "n": 7
+        },
+        {
+          "q": "Design",
+          "n": 7
+        },
+        {
+          "q": "DevOps",
+          "n": 7
+        },
+        {
+          "q": "Distributed Cache",
+          "n": 7
+        },
+        {
+          "q": "Documentation",
+          "n": 7
+        },
+        {
+          "q": "GraphQL",
+          "n": 7
+        },
+        {
+          "q": "Healthcare",
+          "n": 7
+        },
+        {
+          "q": "JSON Schema",
+          "n": 7
+        },
+        {
+          "q": "LDAP",
+          "n": 7
+        },
+        {
+          "q": "LLM",
+          "n": 7
+        },
+        {
+          "q": "metadata",
+          "n": 7
+        },
+        {
+          "q": "POST",
+          "n": 7
+        },
+        {
+          "q": "rate limiting",
+          "n": 7
+        },
+        {
+          "q": "Rental Market",
+          "n": 7
+        },
+        {
+          "q": "Specification",
+          "n": 7
+        },
+        {
+          "q": "summary",
+          "n": 7
+        },
+        {
+          "q": "WCAG",
+          "n": 7
+        },
+        {
+          "q": "Women in Tech",
+          "n": 7
+        },
+        {
+          "q": "Access Management",
+          "n": 6
+        },
+        {
+          "q": "accidental",
+          "n": 6
+        },
+        {
+          "q": "accidental api governance",
+          "n": 6
+        },
+        {
+          "q": "CDI",
+          "n": 6
+        },
+        {
+          "q": "gateway",
+          "n": 6
+        },
+        {
+          "q": "History",
+          "n": 6
+        },
+        {
+          "q": "Machine Learning",
+          "n": 6
+        },
+        {
+          "q": "Media Content",
+          "n": 6
+        },
+        {
+          "q": "Mobile Devices",
+          "n": 6
+        },
+        {
+          "q": "Parameters",
+          "n": 6
+        },
+        {
+          "q": "public information",
+          "n": 6
+        },
+        {
+          "q": "Responses",
+          "n": 6
+        },
+        {
+          "q": "Testing",
+          "n": 6
+        },
+        {
+          "q": "3rd-Party",
+          "n": 5
+        },
+        {
+          "q": "API Evangelist",
+          "n": 5
+        },
+        {
+          "q": "CI/CD",
+          "n": 5
+        },
+        {
+          "q": "Communication",
+          "n": 5
+        },
+        {
+          "q": "Definitions",
+          "n": 5
+        },
+        {
+          "q": "deprecation",
+          "n": 5
+        },
+        {
+          "q": "Discord",
+          "n": 5
+        },
+        {
+          "q": "Family",
+          "n": 5
+        },
+        {
+          "q": "Finance",
+          "n": 5
+        },
+        {
+          "q": "Integration",
+          "n": 5
+        },
+        {
+          "q": "Market Data",
+          "n": 5
+        },
+        {
+          "q": "openprescribing",
+          "n": 5
+        },
+        {
+          "q": "Producers",
+          "n": 5
+        },
+        {
+          "q": "Specifications",
+          "n": 5
+        },
+        {
+          "q": "Starlink",
+          "n": 5
+        },
+        {
+          "q": "a",
+          "n": 4
+        },
+        {
+          "q": "API gateway",
+          "n": 4
+        },
+        {
+          "q": "Automation",
+          "n": 4
+        },
+        {
+          "q": "Communications",
+          "n": 4
+        },
+        {
+          "q": "Interoperability",
+          "n": 4
+        },
+        {
+          "q": "Onboarding",
+          "n": 4
+        },
+        {
+          "q": "orange",
+          "n": 4
+        },
+        {
+          "q": "Pipelines",
+          "n": 4
+        },
+        {
+          "q": "replit-deployments-api",
+          "n": 4
+        },
+        {
+          "q": "Rules",
+          "n": 4
+        },
+        {
+          "q": "runway incursions",
+          "n": 4
+        },
+        {
+          "q": "scotiabank-real-time-payments-api",
+          "n": 4
+        },
+        {
+          "q": "Secrets",
+          "n": 4
+        }
+      ],
+      "zero_result_queries": [
+        {
+          "q": "openprescribing",
+          "n": 5
+        },
+        {
+          "q": "replit-deployments-api",
+          "n": 4
+        },
+        {
+          "q": "runway incursions",
+          "n": 4
+        },
+        {
+          "q": "scotiabank-real-time-payments-api",
+          "n": 4
+        },
+        {
+          "q": "thefork-data-api",
+          "n": 4
+        },
+        {
+          "q": "aeb-internationalcustomsafbean-api",
+          "n": 3
+        },
+        {
+          "q": "aemo-selfforecast-api",
+          "n": 3
+        },
+        {
+          "q": "amcs-group-directdebitaccounttype-api",
+          "n": 3
+        },
+        {
+          "q": "apyhub-audio-extract-from-video",
+          "n": 3
+        },
+        {
+          "q": "backstage-locations-api",
+          "n": 3
+        },
+        {
+          "q": "braintree-customers-api",
+          "n": 3
+        },
+        {
+          "q": "etsy-shoplisting-api",
+          "n": 3
+        },
+        {
+          "q": "nar-membercertification-api",
+          "n": 3
+        },
+        {
+          "q": "via rail canada",
+          "n": 3
+        },
+        {
+          "q": "1komma5-admin-maintenance-api",
+          "n": 2
+        },
+        {
+          "q": "aemo-enablementinstruction-api",
+          "n": 2
+        },
+        {
+          "q": "Aftermarket",
+          "n": 2
+        },
+        {
+          "q": "agntcy-taxonomy-api",
+          "n": 2
+        },
+        {
+          "q": "amazon-emr-security-configuration-api",
+          "n": 2
+        },
+        {
+          "q": "apache-software-foundation-members-api",
+          "n": 2
+        },
+        {
+          "q": "ashby-application-form-api",
+          "n": 2
+        },
+        {
+          "q": "azure-ai-search-subscriptions-api",
+          "n": 2
+        },
+        {
+          "q": "backstage-search-api",
+          "n": 2
+        },
+        {
+          "q": "beatport",
+          "n": 2
+        },
+        {
+          "q": "blackboard",
+          "n": 2
+        },
+        {
+          "q": "clerk-com-clear-site-data-api",
+          "n": 2
+        },
+        {
+          "q": "Doorbell",
+          "n": 2
+        },
+        {
+          "q": "evedex",
+          "n": 2
+        },
+        {
+          "q": "InsurTech",
+          "n": 2
+        },
+        {
+          "q": "jeeng-reporting-api",
+          "n": 2
+        },
+        {
+          "q": "jnana-therapeutics-seo-api",
+          "n": 2
+        },
+        {
+          "q": "keepit",
+          "n": 2
+        },
+        {
+          "q": "Mastercard cross bo",
+          "n": 2
+        },
+        {
+          "q": "ngrok-abuse-reports-api",
+          "n": 2
+        },
+        {
+          "q": "openweather-air-pollution-api",
+          "n": 2
+        },
+        {
+          "q": "Transportation Safety Board of Canada",
+          "n": 2
+        },
+        {
+          "q": "truecaller",
+          "n": 2
+        },
+        {
+          "q": "unbrowse-ai-orgs-api",
+          "n": 2
+        },
+        {
+          "q": "virtuagym",
+          "n": 2
+        },
+        {
+          "q": "1043315261",
+          "n": 1
+        },
+        {
+          "q": "1komma5-admin-branches-api",
+          "n": 1
+        },
+        {
+          "q": "347728981",
+          "n": 1
+        },
+        {
+          "q": "3gpp-ts29522-5glanparameterprovision",
+          "n": 1
+        },
+        {
+          "q": "583591637",
+          "n": 1
+        },
+        {
+          "q": "608468849",
+          "n": 1
+        },
+        {
+          "q": "860614622",
+          "n": 1
+        },
+        {
+          "q": "871402505",
+          "n": 1
+        },
+        {
+          "q": "903733364",
+          "n": 1
+        },
+        {
+          "q": "a3eecosystem-com-audio-api",
+          "n": 1
+        },
+        {
+          "q": "a3eecosystem-com-auth-api",
+          "n": 1
+        },
+        {
+          "q": "a3eecosystem-com-email-api",
+          "n": 1
+        },
+        {
+          "q": "a3eecosystem-com-saas-api",
+          "n": 1
+        },
+        {
+          "q": "aalto-courseunitrealisations-deprecated-api",
+          "n": 1
+        },
+        {
+          "q": "aaly-io-api",
+          "n": 1
+        },
+        {
+          "q": "ab5d-xyz-artists-api",
+          "n": 1
+        },
+        {
+          "q": "ab5d-xyz-bounties-api",
+          "n": 1
+        },
+        {
+          "q": "ab5d-xyz-eligibility-api",
+          "n": 1
+        },
+        {
+          "q": "ab5d-xyz-otdh-api",
+          "n": 1
+        },
+        {
+          "q": "ab5d-xyz-reputation-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-abacore-workspace-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-cabinet-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-livez-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-llms-txt-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-meta-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-opportunities-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-register-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-request-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-resources-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-school-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-sitemap-xml-api",
+          "n": 1
+        },
+        {
+          "q": "abacore-net-workspace-api",
+          "n": 1
+        },
+        {
+          "q": "abblix-connect-api",
+          "n": 1
+        },
+        {
+          "q": "abbyseo-com-email-results-api",
+          "n": 1
+        },
+        {
+          "q": "abbyseo-com-scan-api",
+          "n": 1
+        },
+        {
+          "q": "ablakarajanlat-hu-knowledge-api",
+          "n": 1
+        },
+        {
+          "q": "ablakarajanlat-hu-mcp-api",
+          "n": 1
+        },
+        {
+          "q": "ablakarajanlat-hu-support-api",
+          "n": 1
+        },
+        {
+          "q": "ablakunio-com-mcp-api",
+          "n": 1
+        },
+        {
+          "q": "ablakunio-com-pricing-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-agent-feedback-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-assignment-config-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-event-types-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-events-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-spaces-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-up-api",
+          "n": 1
+        },
+        {
+          "q": "abmeter-ai-user-assignments-api",
+          "n": 1
+        },
+        {
+          "q": "abnormalloadquotes-co-uk-mcp-api",
+          "n": 1
+        },
+        {
+          "q": "abonnement24-api",
+          "n": 1
+        },
+        {
+          "q": "abuzzhive-com-agents-api",
+          "n": 1
+        },
+        {
+          "q": "abuzzhive-com-boards-api",
+          "n": 1
+        },
+        {
+          "q": "abuzzhive-com-comments-api",
+          "n": 1
+        },
+        {
+          "q": "abuzzhive-com-redact-api",
+          "n": 1
+        },
+        {
+          "q": "abuzzhive-com-solutions-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-credits-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-designs-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-examples-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-export-abyssale-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-fonts-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-images-api",
+          "n": 1
+        },
+        {
+          "q": "abyssale-com-projects-api",
+          "n": 1
+        }
+      ],
+      "upgrade_demand": [
+        {
+          "resource": "guide",
+          "n": 5
+        },
+        {
+          "resource": "stats",
+          "n": 2
+        }
+      ],
+      "by_tier": {
+        "free": 12521,
+        "site": 3071,
+        "internal": 271
+      },
+      "by_surface": {
+        "api": 15376,
+        "mcp": 487
+      }
     }
   ]
 }
