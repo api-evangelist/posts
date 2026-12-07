@@ -27,24 +27,24 @@ Semantic routing, semantic caching, tool selection and guardrails all work bette
 
 ## What the catalog says
 
-I ran the numbers across the [APIs.io](https://apis.io) catalog. These come from an October snapshot of the Kin Score and Agent Readiness checks, covering about 33,000 scored providers, with the AI and LLM providers broken out (about 5,400 scored). They count only what the provider itself publishes, not what we generated for them.
+I pulled the live Agent Readiness numbers from [APIs.io](https://apis.io), scored on December 5 across 52,321 providers, and broke out the 13,494 scored providers in the artificial intelligence industry. Each number is the share of providers that satisfy the check.
 
 | What a gateway needs | All providers | AI providers |
 |---|---|---|
-| OpenAPI published | 31.4% | 30.6% |
-| Every operation described (of those with OpenAPI) | 7.2% | 4.9% |
-| OAuth scopes fully listed (of those with OpenAPI) | 8.7% | 5.5% |
-| llms.txt | 32.6% | 48.6% |
-| MCP server | 12.4% | 21.2% |
-| A2A agent card | 1.3% | 3.1% |
-| Plans published | 10.3% | 24.1% |
-| Rate limits documented | 6.3% | 7.6% |
-| Deprecation policy | 4.2% | 4.6% |
-| Status page | 12.0% | 13.3% |
+| A machine-readable API spec | 33.0% | 40.9% |
+| Clear authentication | 40.4% | 53.7% |
+| OAuth protected resource metadata | 16.8% | 28.1% |
+| A well-known API catalog | 9.7% | 16.0% |
+| An A2A agent card | 3.7% | 7.8% |
+| A rate limit signal | 25.6% | 4.7% |
+| Error semantics an agent can act on | 24.8% | 18.2% |
+| Documented reversibility | 10.5% | 3.5% |
+| Idempotency | 8.9% | 7.6% |
+| Agentic commerce support | 1.4% | 2.3% |
 
-Two things jump out at me. First, the AI providers lead on the surfaces aimed at agents. Half publish llms.txt, a fifth run an MCP server, and they are more than twice as likely to publish plans. They know agents are coming.
+Two things jump out at me. First, the AI providers lead on being found and getting in. They are more likely to publish a spec, explain their auth, publish OAuth metadata, run a well-known catalog and publish an agent card. They know agents are coming.
 
-Second, they do not lead on the metadata a gateway actually routes and spends by. Fewer than one in twenty AI providers with an OpenAPI describe every operation. Fewer than one in ten document their rate limits. Under five percent publish a deprecation policy. The metadata that would let a gateway make good semantic and economic decisions about AI APIs is thinner at the AI providers than it is across the rest of the catalog.
+Second, they trail on exactly the metadata a gateway spends and routes by. Fewer than one in twenty AI providers sends a rate limit signal, against one in four across the whole catalog. They are less likely to return errors an agent can act on, and far less likely to say whether an action can be undone. The providers whose every call has a variable cost are the least likely to tell a gateway how much it can call them.
 
 ## Governance is where gateway intelligence comes from
 
