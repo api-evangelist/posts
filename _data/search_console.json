@@ -5023,7 +5023,7 @@
   {
    "week_starting": "2026-11-16",
    "week_ending": "2026-11-22",
-   "fetched_at": "2026-12-07T13:06:39.896350+00:00",
+   "fetched_at": "2026-12-07T15:48:25.791806+00:00",
    "clicks": 2144,
    "impressions": 754317,
    "ctr_pct": 0.28,
@@ -5740,7 +5740,7 @@
   {
    "week_starting": "2026-11-23",
    "week_ending": "2026-11-29",
-   "fetched_at": "2026-12-07T13:06:42.564706+00:00",
+   "fetched_at": "2026-12-07T15:48:27.407239+00:00",
    "clicks": 2093,
    "impressions": 666618,
    "ctr_pct": 0.31,
@@ -6457,13 +6457,13 @@
   {
    "week_starting": "2026-11-30",
    "week_ending": "2026-12-06",
-   "fetched_at": "2026-12-07T13:06:44.489413+00:00",
-   "clicks": 2247,
-   "impressions": 839626,
+   "fetched_at": "2026-12-07T15:48:29.409686+00:00",
+   "clicks": 2266,
+   "impressions": 842550,
    "ctr_pct": 0.27,
-   "position": 11.3,
+   "position": 11.2,
    "distinct_queries": 1000,
-   "query_coverage_pct": 21.5,
+   "query_coverage_pct": 21.4,
    "queries": [
     {
      "query": "api evangelist",
@@ -6475,7 +6475,7 @@
     {
      "query": "basepic",
      "clicks": 13,
-     "impressions": 1667,
+     "impressions": 1678,
      "ctr_pct": 0.8,
      "position": 6.3
     },
@@ -6496,15 +6496,15 @@
     {
      "query": "fake store api",
      "clicks": 5,
-     "impressions": 352,
+     "impressions": 364,
      "ctr_pct": 1.4,
-     "position": 8.0
+     "position": 8
     },
     {
      "query": "kin lane",
      "clicks": 5,
-     "impressions": 26,
-     "ctr_pct": 19.2,
+     "impressions": 27,
+     "ctr_pct": 18.5,
      "position": 2.9
     },
     {
@@ -6524,7 +6524,7 @@
     {
      "query": "snapwonders",
      "clicks": 5,
-     "impressions": 2429,
+     "impressions": 2442,
      "ctr_pct": 0.2,
      "position": 4.8
     },
@@ -6545,7 +6545,7 @@
     {
      "query": "ip.sb",
      "clicks": 4,
-     "impressions": 1611,
+     "impressions": 1613,
      "ctr_pct": 0.2,
      "position": 4.0
     },
@@ -6566,14 +6566,14 @@
     {
      "query": "aginera",
      "clicks": 3,
-     "impressions": 129,
+     "impressions": 131,
      "ctr_pct": 2.3,
      "position": 6.2
     },
     {
      "query": "api nex",
      "clicks": 3,
-     "impressions": 324,
+     "impressions": 325,
      "ctr_pct": 0.9,
      "position": 3.6
     },
@@ -6615,9 +6615,9 @@
     {
      "query": "17track api",
      "clicks": 2,
-     "impressions": 112,
+     "impressions": 114,
      "ctr_pct": 1.8,
-     "position": 5.0
+     "position": 5.1
     },
     {
      "query": "aginera ai",
@@ -6629,7 +6629,7 @@
     {
      "query": "aisstream",
      "clicks": 2,
-     "impressions": 292,
+     "impressions": 293,
      "ctr_pct": 0.7,
      "position": 5.5
     },
@@ -6690,6 +6690,13 @@
      "position": 4.6
     },
     {
+     "query": "google flow api",
+     "clicks": 2,
+     "impressions": 552,
+     "ctr_pct": 0.4,
+     "position": 9.1
+    },
+    {
      "query": "guardian news api key",
      "clicks": 2,
      "impressions": 9,
@@ -6699,8 +6706,8 @@
     {
      "query": "hifi api",
      "clicks": 2,
-     "impressions": 34,
-     "ctr_pct": 5.9,
+     "impressions": 35,
+     "ctr_pct": 5.7,
      "position": 5.8
     },
     {
@@ -6713,14 +6720,14 @@
     {
      "query": "huggingbay.xyz",
      "clicks": 2,
-     "impressions": 30,
-     "ctr_pct": 6.7,
-     "position": 4.2
+     "impressions": 31,
+     "ctr_pct": 6.5,
+     "position": 4.3
     },
     {
      "query": "imgbb",
      "clicks": 2,
-     "impressions": 1508,
+     "impressions": 1512,
      "ctr_pct": 0.1,
      "position": 4.3
     },
@@ -6734,9 +6741,9 @@
     {
      "query": "myfitnesspal api",
      "clicks": 2,
-     "impressions": 117,
+     "impressions": 118,
      "ctr_pct": 1.7,
-     "position": 15.5
+     "position": 15.4
     },
     {
      "query": "navan api documentation",
@@ -6807,13 +6814,6 @@
      "impressions": 5,
      "ctr_pct": 40.0,
      "position": 6.6
-    },
-    {
-     "query": "spicy api",
-     "clicks": 2,
-     "impressions": 420,
-     "ctr_pct": 0.5,
-     "position": 7.7
     }
    ],
    "pages": [
@@ -6827,14 +6827,14 @@
     {
      "page": "/store/basepic-com-images-api/",
      "clicks": 17,
-     "impressions": 1791,
+     "impressions": 1803,
      "ctr_pct": 0.9,
      "position": 6.2
     },
     {
      "page": "/store/uplika-com-platforms-api/",
      "clicks": 16,
-     "impressions": 1045,
+     "impressions": 1051,
      "ctr_pct": 1.5,
      "position": 6.0
     },
@@ -6848,7 +6848,7 @@
     {
      "page": "/2021/08/12/what-is-httpbin-and-what-can-you-do-with-the-api/",
      "clicks": 11,
-     "impressions": 6253,
+     "impressions": 6258,
      "ctr_pct": 0.2,
      "position": 10.3
     },
@@ -6869,23 +6869,30 @@
     {
      "page": "/about/kin-lane/",
      "clicks": 8,
-     "impressions": 114,
+     "impressions": 115,
      "ctr_pct": 7.0,
      "position": 4.1
     },
     {
      "page": "/rating/",
      "clicks": 8,
-     "impressions": 69,
-     "ctr_pct": 11.6,
-     "position": 9.6
+     "impressions": 70,
+     "ctr_pct": 11.4,
+     "position": 9.5
     },
     {
      "page": "/store/fake-store-api-auth-api/",
      "clicks": 8,
-     "impressions": 733,
+     "impressions": 756,
      "ctr_pct": 1.1,
      "position": 8.7
+    },
+    {
+     "page": "/store/the-open-movie-database-movies-api/",
+     "clicks": 8,
+     "impressions": 1144,
+     "ctr_pct": 0.7,
+     "position": 8.8
     },
     {
      "page": "/store/google-forms-google-forms-api-v1/",
@@ -6897,7 +6904,7 @@
     {
      "page": "/store/imgbb-images-api/",
      "clicks": 7,
-     "impressions": 3133,
+     "impressions": 3146,
      "ctr_pct": 0.2,
      "position": 5.1
     },
@@ -6916,32 +6923,32 @@
      "position": 9.5
     },
     {
-     "page": "/store/the-open-movie-database-movies-api/",
-     "clicks": 7,
-     "impressions": 1139,
-     "ctr_pct": 0.6,
-     "position": 8.8
-    },
-    {
      "page": "/store/aisstream-ais-stream-api/",
      "clicks": 6,
-     "impressions": 884,
+     "impressions": 886,
      "ctr_pct": 0.7,
      "position": 6.8
     },
     {
      "page": "/store/foundplay-io-games-api/",
      "clicks": 6,
-     "impressions": 202,
-     "ctr_pct": 3.0,
+     "impressions": 204,
+     "ctr_pct": 2.9,
      "position": 5.5
     },
     {
      "page": "/store/roblox-engine-api-assets-api/",
      "clicks": 6,
-     "impressions": 1526,
+     "impressions": 1533,
      "ctr_pct": 0.4,
      "position": 9.4
+    },
+    {
+     "page": "/store/sandbase-ai-secrets-api/",
+     "clicks": 6,
+     "impressions": 208,
+     "ctr_pct": 2.9,
+     "position": 4.9
     },
     {
      "page": "/store/sportstatsapi-darts-api/",
@@ -6951,23 +6958,30 @@
      "position": 9.2
     },
     {
+     "page": "/store/useapi-google-flow-api/",
+     "clicks": 6,
+     "impressions": 1065,
+     "ctr_pct": 0.6,
+     "position": 8.6
+    },
+    {
      "page": "/store/17track-tracking-api/",
      "clicks": 5,
-     "impressions": 607,
+     "impressions": 610,
      "ctr_pct": 0.8,
      "position": 6.7
     },
     {
      "page": "/store/aginera-ai-documents-api/",
      "clicks": 5,
-     "impressions": 154,
+     "impressions": 156,
      "ctr_pct": 3.2,
      "position": 5.9
     },
     {
      "page": "/store/avito-core-api/",
      "clicks": 5,
-     "impressions": 368,
+     "impressions": 369,
      "ctr_pct": 1.4,
      "position": 5.0
     },
@@ -6977,29 +6991,15 @@
      "impressions": 60,
      "ctr_pct": 8.3,
      "position": 9.4
-    },
-    {
-     "page": "/store/hifi-file-api/",
-     "clicks": 5,
-     "impressions": 88,
-     "ctr_pct": 5.7,
-     "position": 5.8
-    },
-    {
-     "page": "/store/microsoft-copilot-chat-api/",
-     "clicks": 5,
-     "impressions": 412,
-     "ctr_pct": 1.2,
-     "position": 9.6
     }
    ],
    "near_misses": [
     {
      "query": "myfitnesspal api",
      "clicks": 2,
-     "impressions": 117,
+     "impressions": 118,
      "ctr_pct": 1.7,
-     "position": 15.5
+     "position": 15.4
     },
     {
      "query": "robinhood api",
@@ -7018,9 +7018,9 @@
     {
      "query": "copilot api",
      "clicks": 1,
-     "impressions": 58,
+     "impressions": 59,
      "ctr_pct": 1.7,
-     "position": 13.5
+     "position": 13.4
     },
     {
      "query": "pokemon tcg api",
