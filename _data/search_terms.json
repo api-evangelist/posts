@@ -16966,6 +16966,839 @@
         "api": 15376,
         "mcp": 487
       }
+    },
+    {
+      "week_starting": "2026-11-30",
+      "week_ending": "2026-12-06",
+      "fetched_at": "2026-12-07T13:06:36Z",
+      "days_found": 7,
+      "days_expected": 7,
+      "total_searches": 21899,
+      "unique_terms": 5493,
+      "unmet_terms": 4807,
+      "top_queries": [
+        {
+          "q": "APIs.json",
+          "n": 16
+        },
+        {
+          "q": "Data Visualization",
+          "n": 16
+        },
+        {
+          "q": "OAuth",
+          "n": 16
+        },
+        {
+          "q": "Black boxes",
+          "n": 15
+        },
+        {
+          "q": "Properties",
+          "n": 14
+        },
+        {
+          "q": "Platform",
+          "n": 13
+        },
+        {
+          "q": "4xx",
+          "n": 12
+        },
+        {
+          "q": "API Governance",
+          "n": 12
+        },
+        {
+          "q": "Braking systems",
+          "n": 12
+        },
+        {
+          "q": "Design",
+          "n": 12
+        },
+        {
+          "q": "Evangelist",
+          "n": 12
+        },
+        {
+          "q": "GET",
+          "n": 12
+        },
+        {
+          "q": "governance",
+          "n": 12
+        },
+        {
+          "q": "openapi",
+          "n": 12
+        },
+        {
+          "q": "Components",
+          "n": 11
+        },
+        {
+          "q": "betfair-historic-data-api",
+          "n": 10
+        },
+        {
+          "q": "DevOps",
+          "n": 10
+        },
+        {
+          "q": "Event Management",
+          "n": 10
+        },
+        {
+          "q": "legal",
+          "n": 10
+        },
+        {
+          "q": "Portal",
+          "n": 10
+        },
+        {
+          "q": "Schema",
+          "n": 10
+        },
+        {
+          "q": "apis",
+          "n": 9
+        },
+        {
+          "q": "Certificate Transparency",
+          "n": 9
+        },
+        {
+          "q": "Data",
+          "n": 9
+        },
+        {
+          "q": "Management",
+          "n": 9
+        },
+        {
+          "q": "metadata",
+          "n": 9
+        },
+        {
+          "q": "Visual Anthropology",
+          "n": 9
+        },
+        {
+          "q": "Visualization",
+          "n": 9
+        },
+        {
+          "q": "2xx",
+          "n": 8
+        },
+        {
+          "q": "AI Agents",
+          "n": 8
+        },
+        {
+          "q": "Authoring Tool",
+          "n": 8
+        },
+        {
+          "q": "Business Intelligence",
+          "n": 8
+        },
+        {
+          "q": "CI/CD",
+          "n": 8
+        },
+        {
+          "q": "Configuration Management",
+          "n": 8
+        },
+        {
+          "q": "Documentation",
+          "n": 8
+        },
+        {
+          "q": "Enterprise Software",
+          "n": 8
+        },
+        {
+          "q": "Evangelism",
+          "n": 8
+        },
+        {
+          "q": "Financial Data",
+          "n": 8
+        },
+        {
+          "q": "Financial Services",
+          "n": 8
+        },
+        {
+          "q": "High Performance",
+          "n": 8
+        },
+        {
+          "q": "Kin Score",
+          "n": 8
+        },
+        {
+          "q": "Parameters",
+          "n": 8
+        },
+        {
+          "q": "Sales Automation",
+          "n": 8
+        },
+        {
+          "q": "T1",
+          "n": 8
+        },
+        {
+          "q": "Testing",
+          "n": 8
+        },
+        {
+          "q": "Cloud",
+          "n": 7
+        },
+        {
+          "q": "Demonstrating",
+          "n": 7
+        },
+        {
+          "q": "education",
+          "n": 7
+        },
+        {
+          "q": "Healthcare",
+          "n": 7
+        },
+        {
+          "q": "Historical",
+          "n": 7
+        },
+        {
+          "q": "Product Updates",
+          "n": 7
+        },
+        {
+          "q": "Software Development",
+          "n": 7
+        },
+        {
+          "q": "Specification",
+          "n": 7
+        },
+        {
+          "q": "API Evangelist",
+          "n": 6
+        },
+        {
+          "q": "binance",
+          "n": 6
+        },
+        {
+          "q": "Default",
+          "n": 6
+        },
+        {
+          "q": "gateway",
+          "n": 6
+        },
+        {
+          "q": "JSON Schema",
+          "n": 6
+        },
+        {
+          "q": "patent",
+          "n": 6
+        },
+        {
+          "q": "Problems",
+          "n": 6
+        },
+        {
+          "q": "Producers",
+          "n": 6
+        },
+        {
+          "q": "Security",
+          "n": 6
+        },
+        {
+          "q": "Security Engineering",
+          "n": 6
+        },
+        {
+          "q": "Standards",
+          "n": 6
+        },
+        {
+          "q": "101",
+          "n": 5
+        },
+        {
+          "q": "break glass",
+          "n": 5
+        },
+        {
+          "q": "Business",
+          "n": 5
+        },
+        {
+          "q": "C",
+          "n": 5
+        },
+        {
+          "q": "coupa",
+          "n": 5
+        },
+        {
+          "q": "discovery",
+          "n": 5
+        },
+        {
+          "q": "GraphQL",
+          "n": 5
+        },
+        {
+          "q": "MCP",
+          "n": 5
+        },
+        {
+          "q": "rate limiting",
+          "n": 5
+        },
+        {
+          "q": "Responses",
+          "n": 5
+        },
+        {
+          "q": "Specifications",
+          "n": 5
+        },
+        {
+          "q": "a",
+          "n": 4
+        },
+        {
+          "q": "amazon-chime-voice-connector-groups-api",
+          "n": 4
+        },
+        {
+          "q": "amsterdam-nl-dossiers-api",
+          "n": 4
+        },
+        {
+          "q": "atisrelay-com-account-api",
+          "n": 4
+        },
+        {
+          "q": "avi-networks-siteversion-api",
+          "n": 4
+        },
+        {
+          "q": "aws-waf-regex-match-set-api",
+          "n": 4
+        },
+        {
+          "q": "azure-ai-foundry-analyzerresults-api",
+          "n": 4
+        },
+        {
+          "q": "azure-log-analytics-intelligencepacks-api",
+          "n": 4
+        },
+        {
+          "q": "Community",
+          "n": 4
+        },
+        {
+          "q": "Definitions",
+          "n": 4
+        },
+        {
+          "q": "eagleview-get-property-data-api",
+          "n": 4
+        },
+        {
+          "q": "eagleview-retrieving-files-api",
+          "n": 4
+        },
+        {
+          "q": "elastic-analytics-api",
+          "n": 4
+        },
+        {
+          "q": "Embeddable",
+          "n": 4
+        },
+        {
+          "q": "ergonia-works-official-api",
+          "n": 4
+        },
+        {
+          "q": "Federation",
+          "n": 4
+        },
+        {
+          "q": "Flink",
+          "n": 4
+        },
+        {
+          "q": "Guidance",
+          "n": 4
+        },
+        {
+          "q": "Job Board",
+          "n": 4
+        },
+        {
+          "q": "johnsessentials-com-workflows-api",
+          "n": 4
+        },
+        {
+          "q": "justblogged-com-members-api",
+          "n": 4
+        },
+        {
+          "q": "POST",
+          "n": 4
+        },
+        {
+          "q": "Salesforce",
+          "n": 4
+        },
+        {
+          "q": "Services",
+          "n": 4
+        },
+        {
+          "q": "stop",
+          "n": 4
+        }
+      ],
+      "zero_result_queries": [
+        {
+          "q": "betfair-historic-data-api",
+          "n": 10
+        },
+        {
+          "q": "amazon-chime-bans-api",
+          "n": 4
+        },
+        {
+          "q": "amazon-chime-voice-connector-groups-api",
+          "n": 4
+        },
+        {
+          "q": "amsterdam-nl-dossiers-api",
+          "n": 4
+        },
+        {
+          "q": "atisrelay-com-account-api",
+          "n": 4
+        },
+        {
+          "q": "avi-networks-siteversion-api",
+          "n": 4
+        },
+        {
+          "q": "aws-waf-regex-match-set-api",
+          "n": 4
+        },
+        {
+          "q": "azure-ai-foundry-analyzerresults-api",
+          "n": 4
+        },
+        {
+          "q": "azure-log-analytics-intelligencepacks-api",
+          "n": 4
+        },
+        {
+          "q": "eagleview-get-property-data-api",
+          "n": 4
+        },
+        {
+          "q": "eagleview-retrieving-files-api",
+          "n": 4
+        },
+        {
+          "q": "ergonia-works-official-api",
+          "n": 4
+        },
+        {
+          "q": "johnsessentials-com-workflows-api",
+          "n": 4
+        },
+        {
+          "q": "justblogged-com-members-api",
+          "n": 4
+        },
+        {
+          "q": "abatement-fyi-certificates-api",
+          "n": 3
+        },
+        {
+          "q": "amazon-chime-channels-api",
+          "n": 3
+        },
+        {
+          "q": "amex-gbt-doc-audit-clean-up-controller-api",
+          "n": 3
+        },
+        {
+          "q": "amsterdam-nl-wijken-api",
+          "n": 3
+        },
+        {
+          "q": "atisrelay-com-audio-api",
+          "n": 3
+        },
+        {
+          "q": "authgateway-getingeniousai-com-connector-api",
+          "n": 3
+        },
+        {
+          "q": "axiomworks-co-uk-samples-api",
+          "n": 3
+        },
+        {
+          "q": "azure-event-grid-partnernamespaces-api",
+          "n": 3
+        },
+        {
+          "q": "azure-networking-services-expressroutelaglinks-api",
+          "n": 3
+        },
+        {
+          "q": "brreg-no-regnskapsregisteret-api",
+          "n": 3
+        },
+        {
+          "q": "bund-dev-awg-bem-api",
+          "n": 3
+        },
+        {
+          "q": "carbonmark-com-countries-api",
+          "n": 3
+        },
+        {
+          "q": "chargebee-quotes-api",
+          "n": 3
+        },
+        {
+          "q": "computefirst-net-newsletter-api",
+          "n": 3
+        },
+        {
+          "q": "elhub-authentication-api",
+          "n": 3
+        },
+        {
+          "q": "flashdata",
+          "n": 3
+        },
+        {
+          "q": "jointhestudentlife-com-deals-api",
+          "n": 3
+        },
+        {
+          "q": "jumpcloud-email-subscriptions-api",
+          "n": 3
+        },
+        {
+          "q": "ncbi-gene-api",
+          "n": 3
+        },
+        {
+          "q": "oracle-dkim-tag-api",
+          "n": 3
+        },
+        {
+          "q": "a2-milk-company-llms-txt-api",
+          "n": 2
+        },
+        {
+          "q": "abacatepay-checkouts-api",
+          "n": 2
+        },
+        {
+          "q": "adobe-aep-profile-api",
+          "n": 2
+        },
+        {
+          "q": "amazon-iot-greengrass-role-api",
+          "n": 2
+        },
+        {
+          "q": "amazon-trusted-advisor-operations-api",
+          "n": 2
+        },
+        {
+          "q": "anomaly-detection-ilm-api",
+          "n": 2
+        },
+        {
+          "q": "avoindata-prh-fi-description-api",
+          "n": 2
+        },
+        {
+          "q": "azure-ai-search-knowledgesources-api",
+          "n": 2
+        },
+        {
+          "q": "azure-ai-search-privatelinkresources-api",
+          "n": 2
+        },
+        {
+          "q": "azure-networking-services-staticmembers-api",
+          "n": 2
+        },
+        {
+          "q": "blockvectra-chain-api",
+          "n": 2
+        },
+        {
+          "q": "botornot-data-api",
+          "n": 2
+        },
+        {
+          "q": "bynder-asset-usage-v1-api",
+          "n": 2
+        },
+        {
+          "q": "cernion-de-netzfahrplan-fnav-api",
+          "n": 2
+        },
+        {
+          "q": "chia-health-webhook-tests-api",
+          "n": 2
+        },
+        {
+          "q": "cloudflare-argo-analytics-for-geolocation-api",
+          "n": 2
+        },
+        {
+          "q": "cloudinary-ai-video-analysis-api",
+          "n": 2
+        },
+        {
+          "q": "cloudinary-asset-metadata-api",
+          "n": 2
+        },
+        {
+          "q": "cloudinary-assets-api",
+          "n": 2
+        },
+        {
+          "q": "cloudworldmodel-ai-chaos-engineering-api",
+          "n": 2
+        },
+        {
+          "q": "coldstate-ai-usage-api",
+          "n": 2
+        },
+        {
+          "q": "componecat-ai-documentation-links-api",
+          "n": 2
+        },
+        {
+          "q": "con-edison-readingtype-api",
+          "n": 2
+        },
+        {
+          "q": "costheta-dev-fastapi-api",
+          "n": 2
+        },
+        {
+          "q": "crawlcheck-io-disputes-api",
+          "n": 2
+        },
+        {
+          "q": "crawlcheck-io-policy-api",
+          "n": 2
+        },
+        {
+          "q": "datagalaxy-screens-api",
+          "n": 2
+        },
+        {
+          "q": "docebo-rest-api",
+          "n": 2
+        },
+        {
+          "q": "dvla-gov-uk-change-api-key-api",
+          "n": 2
+        },
+        {
+          "q": "dvla-gov-uk-renewal-api",
+          "n": 2
+        },
+        {
+          "q": "dvla-gov-uk-vehicle-api",
+          "n": 2
+        },
+        {
+          "q": "edi-214-claim-acknowledgments-api",
+          "n": 2
+        },
+        {
+          "q": "eightfold-ai-approval-workflow-api",
+          "n": 2
+        },
+        {
+          "q": "endor-labs-organizationmemberlistservice-api",
+          "n": 2
+        },
+        {
+          "q": "endor-labs-repositorycollaboratorsservice-api",
+          "n": 2
+        },
+        {
+          "q": "energy-information-administration-electricity-api",
+          "n": 2
+        },
+        {
+          "q": "eumetsat-body-selections-api",
+          "n": 2
+        },
+        {
+          "q": "everyinfra-com-support-api",
+          "n": 2
+        },
+        {
+          "q": "firesprinklers-fyi-places-api",
+          "n": 2
+        },
+        {
+          "q": "football",
+          "n": 2
+        },
+        {
+          "q": "frase-io-rules-api",
+          "n": 2
+        },
+        {
+          "q": "frvr",
+          "n": 2
+        },
+        {
+          "q": "geoapify-map-tiles-api",
+          "n": 2
+        },
+        {
+          "q": "gitlab-authorization-api",
+          "n": 2
+        },
+        {
+          "q": "ITDR",
+          "n": 2
+        },
+        {
+          "q": "jnexum-com-opiniao-api",
+          "n": 2
+        },
+        {
+          "q": "johnsessentials-com-agent-api",
+          "n": 2
+        },
+        {
+          "q": "jp-morgan-chase-report-types-api",
+          "n": 2
+        },
+        {
+          "q": "jumpseller-com-customers-api",
+          "n": 2
+        },
+        {
+          "q": "juniper-sites-devices-wired-virtual-chassis-api",
+          "n": 2
+        },
+        {
+          "q": "marriott-data-collection-event-api",
+          "n": 2
+        },
+        {
+          "q": "Meesho",
+          "n": 2
+        },
+        {
+          "q": "Metallurgical Coal",
+          "n": 2
+        },
+        {
+          "q": "microsoft-azure-maps-geocode-autocomplete-api",
+          "n": 2
+        },
+        {
+          "q": "microsoft-azure-service-fabric-application-api",
+          "n": 2
+        },
+        {
+          "q": "mirrorfly",
+          "n": 2
+        },
+        {
+          "q": "nudg3-ai-analytics-narrative-alignment-api",
+          "n": 2
+        },
+        {
+          "q": "oilpriceapi-futures-api",
+          "n": 2
+        },
+        {
+          "q": "opencaselaw-ch-statutes-api",
+          "n": 2
+        },
+        {
+          "q": "openprescribing-spending-api",
+          "n": 2
+        },
+        {
+          "q": "oracle-transportation-management-power-data-rates-classifications-api",
+          "n": 2
+        },
+        {
+          "q": "oracle-weblogic-multicast-params-jms-system-resources-jms-resource-uniform-distributed-topics-multicast-api",
+          "n": 2
+        },
+        {
+          "q": "paperlantern-ai-newsletters-api",
+          "n": 2
+        },
+        {
+          "q": "paperoffice-ai-data-ai-map-tiles-api",
+          "n": 2
+        },
+        {
+          "q": "paragon-integrations-api",
+          "n": 2
+        },
+        {
+          "q": "patent",
+          "n": 2
+        }
+      ],
+      "upgrade_demand": [
+        {
+          "resource": "guide",
+          "n": 7
+        },
+        {
+          "resource": "stats",
+          "n": 3
+        }
+      ],
+      "by_tier": {
+        "free": 18304,
+        "site": 3341,
+        "internal": 254
+      },
+      "by_surface": {
+        "api": 21545,
+        "mcp": 354
+      }
     }
   ]
 }
