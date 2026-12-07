@@ -34,7 +34,7 @@ He also named what he called the stopping problem. The machine does not know whe
 
 ## Coaches, not forms
 
-His answer is the coach. Mike showed example coaches from a book he is writing with O'Reilly. Rather than asking you to fill out forms, they put decisions and trade-offs in front of you, can be informed by your organization's own practices, let you change your mind, and then reach a deliberate stopping point where they ask whether you are ready before moving on to execution. In his demo that ended in a simple working app, with the ability to go back and revisit decisions. He tied this to senior and junior mentoring, including an example from a legal office, and said it builds culture, communication and collaboration. Machines beside us, not between us.
+His answer is the coach. Mike showed example coaches from his O'Reilly work on [AI-Driven API Design](https://www.oreilly.com/live-events/ai-driven-api-design/0642572169893/0642572497507/). Rather than asking you to fill out forms, they put decisions and trade-offs in front of you, can be informed by your organization's own practices, let you change your mind, and then reach a deliberate stopping point where they ask whether you are ready before moving on to execution. In his demo that ended in a simple working app, with the ability to go back and revisit decisions. He tied this to senior and junior mentoring, including an example from a legal office, and said it builds culture, communication and collaboration. Machines beside us, not between us.
 
 ## Engelbart goals
 
@@ -46,4 +46,4 @@ This maps directly onto what I am trying to do with API governance. Most governa
 
 It also sharpens how I think about agents. A lot of what I am measuring with agent readiness is whether an API can be safely handed to a machine. Mike's homeostasis point is the other half of that: our systems are archaeological digs of code layered on code, and we are not good at updating them safely. Deterministic contracts like OpenAPI, clear deprecation, and honest rate limits are how we keep the deterministic parts deterministic, so the non-deterministic tools stay on the small problems where they help.
 
-I will be picking up the book when it is out. The talk was a good reminder that the point of all this API and agent plumbing is to keep humans doing the thinking.
+If you want to go deeper, check out Mike's [AI-Driven API Design](https://www.oreilly.com/live-events/ai-driven-api-design/0642572169893/0642572497507/) with O'Reilly. The talk was a good reminder that the point of all this API and agent plumbing is to keep humans doing the thinking.
