@@ -33,7 +33,7 @@ Every one of those features reads the payload and makes a decision about what it
 
 ## The judgement is probabilistic
 
-Here is the part I think matters most for anyone who governs APIs. The configuration is still declarative, but the decision is handed to a model. Azure's semantic cache has a `score-threshold`. Tyk's guardrails default to a threshold of 0.5. Traefik's content guard example uses 0.85. A threshold is not a rule. It is a trade between false positives and false negatives that someone tuned, or did not.
+Here is the part I think matters most for anyone who governs APIs. The configuration is still declarative, but the decision is handed to a model. Azure's semantic cache has a `score-threshold`. Traefik's content guard example uses a score threshold of 0.85. A threshold is not a rule. It is a trade between false positives and false negatives that someone tuned, or did not.
 
 And most of that judgement comes from the same handful of places. Presidio, Lakera, Bedrock Guardrails and Azure Content Safety sit behind a lot of what vendors call guardrails. So the decision about whether your customer's request is allowed, cached or rewritten is being made by a classifier you may not have picked, at a threshold you may not know, with a fail mode you may not have chosen. Tyk is unusually clear here: request filters fail closed and response filters fail open. Most documentation I read did not say.
 
