@@ -22,6 +22,19 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 FRESHNESS="/Users/kinlane/GitHub/api-evangelist/info/search/scripts/check-data-freshness.py"
 
 cd "$REPO"
+
+# NOT ON MAIN? WORK FROM main ANYWAY (2026-12-07). This checkout is shared with other sessions;
+# on 2026-12-07 the posts checkout sat on another session's branch and the Monday commit landed
+# there instead of main. A detached worktree of origin/main, as a sibling of this checkout so
+# the .env walk-up still finds ~/GitHub/api-evangelist/.env and ~/GitHub/.env.
+if [ "$(git branch --show-current)" != "main" ]; then
+  git fetch -q origin main
+  WT="$(dirname "$REPO")/.weekly-wt-$$"
+  git worktree add -q --detach "$WT" origin/main
+  trap 'git -C "$REPO" worktree remove --force "$WT" 2>/dev/null || true' EXIT
+  echo "  checkout is on '$(git branch --show-current)' -- working in a worktree of origin/main"
+  cd "$WT"
+fi
 echo "=== $(date '+%Y-%m-%d %H:%M:%S') weekly search-terms refresh (apievangelist.com) ==="
 
 # Reconcile before fetching. This repo takes concurrent commits from other sessions, and
@@ -53,7 +66,7 @@ fi
 # from GitHub/.env one line at a time — sourcing the file echoes secret fragments.
 ENVF="/Users/kinlane/GitHub/.env"
 envv() { grep -E "^$1=" "$ENVF" | head -1 | cut -d= -f2- | tr -d '"'; }
-GSC_SITE="sc-domain:apievangelist.com" GSC_OUT="$REPO/_data/search_console.json" \
+GSC_SITE="sc-domain:apievangelist.com" GSC_OUT="$PWD/_data/search_console.json" \
 GSC_CLIENT_ID="$(envv API_EVANGELIST_GA_CLIENT_ID)" GSC_CLIENT_SECRET="$(envv API_EVANGELIST_GA_CLIENT_SECRET)" \
 GSC_REFRESH_TOKEN="$(envv GOOGLE_AE_REFRESH_TOKEN)" \
   "$PY" /Users/kinlane/GitHub/api-search/network/scripts/fetch_search_console.py \
@@ -75,5 +88,5 @@ Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>"
 # a modified scoring.yml. Autostash puts them back afterwards; the drafts are never at risk,
 # and a work-in-progress post is not a reason to skip a night's publish.
 git pull --rebase --autostash -q origin main
-git push -q origin main
+git push -q origin HEAD:main
 echo "Pushed search-terms update — the Pages workflow will redeploy /search-terms/."
