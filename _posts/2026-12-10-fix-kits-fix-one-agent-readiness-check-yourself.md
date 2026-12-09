@@ -1,8 +1,9 @@
 ---
-published: false
+published: true
 layout: post
 title: 'Fix Kits: Fix One Agent Readiness Check on Your API, Yourself'
-date: 2026-11-24 15:00:00 +0000
+image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/fix-kits-fix-one-agent-readiness-check-yourself.png
+date: '2026-12-10 09:00:00 +0000'
 author: Kin Lane
 tags:
   - Agent Readiness
@@ -25,7 +26,7 @@ A [fix kit](https://kits.apievangelist.com) covers **one** Agent Readiness check
 - **A check script** that tests your contract the way the scorer does, so you know it passes before you publish.
 - **Notes for your docs platform**: ReadMe, Mintlify, Docusaurus and others.
 
-## The first five
+## Where it started
 
 | Kit | Points | What it fixes |
 |---|---:|---|
@@ -37,7 +38,9 @@ A [fix kit](https://kits.apievangelist.com) covers **one** Agent Readiness check
 
 Most providers in the catalog miss most of these. Stable Error Semantics alone is missing for nearly 37,000 of the 41,000 providers we score. The good news is that several are contract-only changes: your API already behaves correctly, and the contract just doesn't say so.
 
-Each kit is $149, and the first three are $349 as a bundle.
+Those were the first five. There are now 43 kits, covering Agent Readiness checks, Kin Score checks, and three broader design kits for your API, your MCP server and your agent skills. Each kit is $149, and they also come in 13 bundles of three for $349.
+
+For the rest of December I'm publishing a story for every kit, two a day, each one about the problem an agent hits when that check is missing and what good looks like across the catalog.
 
 ## What a kit doesn't do
 
