@@ -48,7 +48,7 @@ nav: Services
         <p class="mb-3">I don't build inside your systems, own your timeline, or coordinate your teams. You own the outcome. I'm there to make sure the work is the right work.</p>
 
         <h2 class="fs-6 fw-semibold mt-4 mb-2">Where you fit in your market</h2>
-        <p class="text-muted">Before you design an MCP server or agent skills, see what your market has already shipped for agents. Do it yourself with the <a href="https://skills.apievangelist.com/kits/competitive-agent-design/">Competitive Agent Design</a> skill ($49) and the paper <a href="https://papers.apievangelist.com/papers/where-you-fit/">Where You Fit</a> ($25), or book a day ($2,000) and we work through it together: your field, what the leaders publish, the eleven design decisions, and a one-page argument for leadership.</p>
+        <p class="text-muted">Before you design an MCP server or agent skills, see what your market has already shipped for agents. Do it yourself with the <a href="https://skills.apievangelist.com/kits/competitive-agent-design/">Competitive Agent Design</a> skill ($49) and the paper <a href="https://papers.apievangelist.com/papers/where-you-fit/">Where You Fit</a> ($25), or book a day ($2,000) and we work through it together. Want a written comparison instead? Name one competitor for a <a href="mailto:kin@apievangelist.com?subject=Free%20competitor%20comparison">free check-by-check comparison</a>, or get the full <a href="https://buy.stripe.com/fZuaEN0ua2ni6Mb2EbdfG0f">industry comparison</a> ($1,250). The whole path is at <a href="http://agent-readiness.apievangelist.com/">agent-readiness.apievangelist.com</a>.</p>
 
         <h2 class="fs-6 fw-semibold mt-4 mb-2">Strategy and platform</h2>
         <ul class="text-muted">
