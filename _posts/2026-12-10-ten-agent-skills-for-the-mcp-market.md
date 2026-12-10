@@ -3,7 +3,7 @@ published: true
 layout: post
 title: 'Ten Agent Skills for the MCP Market'
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/ten-agent-skills-for-the-mcp-market.png
-date: '2026-12-10 21:00:00 +0000'
+date: '2026-12-10 13:30:00 +0000'
 author: Kin Lane
 tags:
   - MCP
