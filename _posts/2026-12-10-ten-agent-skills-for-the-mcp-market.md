@@ -1,7 +1,7 @@
 ---
 published: true
 layout: post
-title: 'Ten Agent Skills for the MCP Market'
+title: 'Seventeen Agent Skills for the MCP Market'
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/ten-agent-skills-for-the-mcp-market.png
 date: '2026-12-10 13:30:00 +0000'
 author: Kin Lane
@@ -14,9 +14,9 @@ tags:
 ---
 On December 8 we sent one anonymous MCP handshake to every hosted MCP server in the [APIs.io](https://apis.io) index and asked each one for its tools. 6,283 hosts answered, and the ones that let us in listed 53,567 tools. We never called a tool, and we never sent a credential. I have written up what we found in a couple of places already: [who hosts the MCP servers](https://apis.io/2026/12/08/who-hosts-the-mcp-servers/), and [the servers nobody wrote](https://apis.io/2026/12/08/the-mcp-servers-nobody-wrote/), the roughly 880 that a docs platform or a store builder generated.
 
-Stories are a good way to share the shape of what we found, but they are not how most people will use it. The people asking me about MCP right now are either building a server or deciding whose server to plug their agents into, and they want the answer to their own question, about their own server or their own shortlist. So we have packaged the research as agent skills. You drop one into your agent, and it answers from the data with a date on every number.
+Stories are a good way to share the shape of what we found, but they are not how most people will use it. The people asking me about MCP right now are building a server, deciding whose server to plug their agents into, or looking for MCP work they can sell, and they want the answer to their own question, about their own server or their own shortlist. So we have packaged the research as agent skills. You drop one into your agent, and it answers from the data with a date on every number.
 
-There are ten of them now, all on [skills.apievangelist.com](https://skills.apievangelist.com/).
+There are seventeen of them now, all on [skills.apievangelist.com](https://skills.apievangelist.com/).
 
 ## If you are building an MCP server
 
@@ -32,6 +32,20 @@ There are ten of them now, all on [skills.apievangelist.com](https://skills.apie
 - **[MCP Tool Safety Map](https://skills.apievangelist.com/kits/mcp-tool-safety-map/) ($49).** 10,180 public tools that create, change, delete or pay for something, and whether each one tells your agent so. This is the one for deciding what your agents can call without a human approving it.
 - **[MCP Coverage by Category](https://skills.apievangelist.com/kits/mcp-coverage-by-category/) ($49).** Which payments, commerce, analytics, fintech and other providers run a hosted MCP server, and whether an agent can get in.
 - **[MCP Provider Map](https://skills.apievangelist.com/kits/mcp-provider-map/) ($49).** The roughly 170 companies that add something around an MCP server rather than being one: analytics, payments, auth, gateways, security and more. Each comes with how it attaches and a vendor link behind every verified claim.
+
+## If you deliver MCP services
+
+Every check a server fails is a piece of work someone could be paid to do, and every company with an API and no MCP server is a build waiting to happen. These seven are for consultants, agencies and integrators looking for that work.
+
+- **[MCP Remediation Leads](https://skills.apievangelist.com/kits/mcp-remediation-leads/) ($99).** 3,244 public MCP servers with tool findings that can be fixed, 2,562 of them hand-built so their owners can fix them. Each comes with the rules it fails, the fix for each, the work sorted into metadata, schema and contract jobs, and the company's size and website.
+- **[MCP Build Leads](https://skills.apievangelist.com/kits/mcp-build-leads/) ($99).** 5,354 API providers that publish their own OpenAPI but run no hosted MCP server that we can find. Before shipping, we probed every one of them at the usual MCP addresses and removed 1,557 that answered, so the list starts cleaner than the index alone would give you. It still deserves a check before you pitch, and the skill includes the checker.
+- **[MCP Auth Upgrade Leads](https://skills.apievangelist.com/kits/mcp-auth-upgrade-leads/) ($49).** 333 servers that turn an agent away without telling it how to get authorized, each with the actual header it sent and the RFC 9728 fix. Small, well-defined jobs with a clear finish line.
+- **[MCP Platform Specialist Map](https://skills.apievangelist.com/kits/mcp-platform-specialist-map/) ($49).** Which hosting and generating platforms carry the most companies' servers, where those servers fail, and who the customers are. It's for deciding which platform to specialise in.
+- **[MCP Category Whitespace](https://skills.apievangelist.com/kits/mcp-category-whitespace/) ($49).** Categories ranked by how many providers have an OpenAPI but no MCP server. Payments alone has 487, and only 14% of payments providers run a hosted server.
+- **[MCP Prospect Audit Pack](https://skills.apievangelist.com/kits/mcp-prospect-audit-pack/) ($49).** Turns any of 6,283 servers into a one-page findings brief, re-checked live on the day, to bring to a first conversation.
+- **[MCP Regression Watch](https://skills.apievangelist.com/kits/mcp-regression-watch/) ($19).** A baseline of every server's authorization, protocol and tools, plus a watcher that tells you what changed on the ones you look after. It's the start of a monitoring retainer.
+
+The lead skills come with rules for how to use them, and I mean them. Every row is an observation of a public endpoint on a date, not a judgement of the company. Re-check before you reach out, and don't publish anyone's findings without their say-so. Opening with "your tools don't declare annotations, here is the fix" starts a conversation; "your server is broken" ends one.
 
 ## If you want to keep up
 
