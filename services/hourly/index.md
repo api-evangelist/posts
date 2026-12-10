@@ -47,6 +47,9 @@ nav: Services
         <h2 class="fs-6 fw-semibold mt-4 mb-2">What it doesn't cover</h2>
         <p class="mb-3">I don't build inside your systems, own your timeline, or coordinate your teams. You own the outcome. I'm there to make sure the work is the right work.</p>
 
+        <h2 class="fs-6 fw-semibold mt-4 mb-2">Where you fit in your market</h2>
+        <p class="text-muted">Before you design an MCP server or agent skills, see what your market has already shipped for agents. Do it yourself with the <a href="https://skills.apievangelist.com/kits/competitive-agent-design/">Competitive Agent Design</a> skill ($49) and the paper <a href="https://papers.apievangelist.com/papers/where-you-fit/">Where You Fit</a> ($25), or book a day ($2,000) and we work through it together: your field, what the leaders publish, the eleven design decisions, and a one-page argument for leadership.</p>
+
         <h2 class="fs-6 fw-semibold mt-4 mb-2">Strategy and platform</h2>
         <ul class="text-muted">
           <li><strong>Strategy and leadership alignment:</strong> <a href="https://www.apisfirst.com/">Claire Barrett, APIs First</a></li>
@@ -56,7 +59,8 @@ nav: Services
         <h2 class="fs-6 fw-semibold mt-4 mb-2">Doing it yourself</h2>
         <ul class="text-muted mb-4">
           <li><a href="https://checklists.apievangelist.com/">Checklist kit</a>: your score itemized into a plan, with your top three fix kits ($499)</li>
-          <li><a href="https://kits.apievangelist.com/">Fix kits</a>: one check, fixed, $149 each</li>
+          <li><a href="https://skills.apievangelist.com/">Skills</a>: one check, fixed, $49 each, or your top three for $119</li>
+          <li><a href="https://buy.stripe.com/3cIaENel09PK7Qf7YvdfG0e">Re-score</a>: a fresh Kin Score and Agent Readiness within two business days, instead of waiting for the weekly build ($149)</li>
           <li><a href="https://papers.apievangelist.com/">Papers</a>: the concepts behind them, $25 each</li>
           <li><a href="https://apis.io/">APIs.io</a>: watch your own listing, and compare yourself with your market</li>
         </ul>
