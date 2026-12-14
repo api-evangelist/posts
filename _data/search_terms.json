@@ -17799,6 +17799,845 @@
         "api": 21545,
         "mcp": 354
       }
+    },
+    {
+      "week_starting": "2026-12-07",
+      "week_ending": "2026-12-13",
+      "fetched_at": "2026-12-14T12:59:50Z",
+      "days_found": 7,
+      "days_expected": 7,
+      "total_searches": 40422,
+      "unique_terms": 3708,
+      "unmet_terms": 1534,
+      "top_queries": [
+        {
+          "q": "Lee",
+          "n": 42
+        },
+        {
+          "q": "openapi",
+          "n": 40
+        },
+        {
+          "q": "4xx",
+          "n": 19
+        },
+        {
+          "q": "AI Agents",
+          "n": 18
+        },
+        {
+          "q": "Documentation",
+          "n": 18
+        },
+        {
+          "q": "login",
+          "n": 18
+        },
+        {
+          "q": "Components",
+          "n": 17
+        },
+        {
+          "q": "Data Visualization",
+          "n": 17
+        },
+        {
+          "q": "Enterprise Software",
+          "n": 17
+        },
+        {
+          "q": "Management",
+          "n": 17
+        },
+        {
+          "q": "OAuth",
+          "n": 17
+        },
+        {
+          "q": "API Governance",
+          "n": 16
+        },
+        {
+          "q": "APIs.json",
+          "n": 16
+        },
+        {
+          "q": "CI/CD",
+          "n": 16
+        },
+        {
+          "q": "Evangelist",
+          "n": 16
+        },
+        {
+          "q": "GET",
+          "n": 16
+        },
+        {
+          "q": "Platform",
+          "n": 16
+        },
+        {
+          "q": "Data",
+          "n": 15
+        },
+        {
+          "q": "Schema",
+          "n": 15
+        },
+        {
+          "q": "Authentication",
+          "n": 14
+        },
+        {
+          "q": "Design",
+          "n": 14
+        },
+        {
+          "q": "GraphQL",
+          "n": 14
+        },
+        {
+          "q": "Business Intelligence",
+          "n": 13
+        },
+        {
+          "q": "Configuration Management",
+          "n": 13
+        },
+        {
+          "q": "DevOps",
+          "n": 13
+        },
+        {
+          "q": "Properties",
+          "n": 13
+        },
+        {
+          "q": "Evangelism",
+          "n": 12
+        },
+        {
+          "q": "Legal",
+          "n": 12
+        },
+        {
+          "q": "Parameters",
+          "n": 12
+        },
+        {
+          "q": "Portal",
+          "n": 12
+        },
+        {
+          "q": "betfair-historic-data-api",
+          "n": 11
+        },
+        {
+          "q": "Certificate Transparency",
+          "n": 11
+        },
+        {
+          "q": "Event Management",
+          "n": 11
+        },
+        {
+          "q": "Financial Data",
+          "n": 11
+        },
+        {
+          "q": "Financial Services",
+          "n": 11
+        },
+        {
+          "q": "Visualization",
+          "n": 11
+        },
+        {
+          "q": "2xx",
+          "n": 10
+        },
+        {
+          "q": "Authoring Tool",
+          "n": 10
+        },
+        {
+          "q": "Braking systems",
+          "n": 10
+        },
+        {
+          "q": "Governance",
+          "n": 10
+        },
+        {
+          "q": "Kin Score",
+          "n": 10
+        },
+        {
+          "q": "Black boxes",
+          "n": 9
+        },
+        {
+          "q": "grpc",
+          "n": 9
+        },
+        {
+          "q": "Protocols",
+          "n": 9
+        },
+        {
+          "q": "Vendor Management",
+          "n": 9
+        },
+        {
+          "q": "ai",
+          "n": 8
+        },
+        {
+          "q": "API Evangelist",
+          "n": 8
+        },
+        {
+          "q": "Demand Response",
+          "n": 8
+        },
+        {
+          "q": "Dependent Types",
+          "n": 8
+        },
+        {
+          "q": "heidelberg",
+          "n": 8
+        },
+        {
+          "q": "Repositories",
+          "n": 8
+        },
+        {
+          "q": "Secrets",
+          "n": 8
+        },
+        {
+          "q": "Specifications",
+          "n": 8
+        },
+        {
+          "q": "Testing",
+          "n": 8
+        },
+        {
+          "q": "trans",
+          "n": 8
+        },
+        {
+          "q": "usando",
+          "n": 8
+        },
+        {
+          "q": "Visualizations",
+          "n": 8
+        },
+        {
+          "q": "accidental",
+          "n": 7
+        },
+        {
+          "q": "APIs",
+          "n": 7
+        },
+        {
+          "q": "Family",
+          "n": 7
+        },
+        {
+          "q": "High Performance",
+          "n": 7
+        },
+        {
+          "q": "Object Storage",
+          "n": 7
+        },
+        {
+          "q": "POST",
+          "n": 7
+        },
+        {
+          "q": "Producers",
+          "n": 7
+        },
+        {
+          "q": "review",
+          "n": 7
+        },
+        {
+          "q": "Security",
+          "n": 7
+        },
+        {
+          "q": "Standards",
+          "n": 7
+        },
+        {
+          "q": "thordata",
+          "n": 7
+        },
+        {
+          "q": "accidental api governance",
+          "n": 6
+        },
+        {
+          "q": "accidental excellence",
+          "n": 6
+        },
+        {
+          "q": "agents",
+          "n": 6
+        },
+        {
+          "q": "break glass",
+          "n": 6
+        },
+        {
+          "q": "CDI",
+          "n": 6
+        },
+        {
+          "q": "Cloud",
+          "n": 6
+        },
+        {
+          "q": "Comparisons",
+          "n": 6
+        },
+        {
+          "q": "DELETE",
+          "n": 6
+        },
+        {
+          "q": "Discord",
+          "n": 6
+        },
+        {
+          "q": "http://mxlobo.com",
+          "n": 6
+        },
+        {
+          "q": "Industries",
+          "n": 6
+        },
+        {
+          "q": "iPaaS",
+          "n": 6
+        },
+        {
+          "q": "metadata",
+          "n": 6
+        },
+        {
+          "q": "MLOps",
+          "n": 6
+        },
+        {
+          "q": "question",
+          "n": 6
+        },
+        {
+          "q": "raise cash",
+          "n": 6
+        },
+        {
+          "q": "rate limiting",
+          "n": 6
+        },
+        {
+          "q": "Responses",
+          "n": 6
+        },
+        {
+          "q": "Rules",
+          "n": 6
+        },
+        {
+          "q": "Sales Automation",
+          "n": 6
+        },
+        {
+          "q": "Types",
+          "n": 6
+        },
+        {
+          "q": "Visual Anthropology",
+          "n": 6
+        },
+        {
+          "q": "a",
+          "n": 5
+        },
+        {
+          "q": "Access Management",
+          "n": 5
+        },
+        {
+          "q": "Adoption",
+          "n": 5
+        },
+        {
+          "q": "Data Engineering",
+          "n": 5
+        },
+        {
+          "q": "demand",
+          "n": 5
+        },
+        {
+          "q": "gateway",
+          "n": 5
+        },
+        {
+          "q": "Healthcare",
+          "n": 5
+        },
+        {
+          "q": "JSON Schema",
+          "n": 5
+        },
+        {
+          "q": "LLM",
+          "n": 5
+        },
+        {
+          "q": "Open",
+          "n": 5
+        }
+      ],
+      "zero_result_queries": [
+        {
+          "q": "betfair-historic-data-api",
+          "n": 11
+        },
+        {
+          "q": "heidelberg",
+          "n": 8
+        },
+        {
+          "q": "aimlapi-video-api",
+          "n": 4
+        },
+        {
+          "q": "athena-health-subscription-api",
+          "n": 4
+        },
+        {
+          "q": "drchrono-audit-api",
+          "n": 4
+        },
+        {
+          "q": "standards",
+          "n": 4
+        },
+        {
+          "q": "usando",
+          "n": 4
+        },
+        {
+          "q": "amcs-group-customertype-api",
+          "n": 3
+        },
+        {
+          "q": "apache-superset-tag-api",
+          "n": 3
+        },
+        {
+          "q": "argo-workflows-syncservice-api",
+          "n": 3
+        },
+        {
+          "q": "birkinbagstock-com-auction-results-api",
+          "n": 3
+        },
+        {
+          "q": "bugbug-io-organizations-api",
+          "n": 3
+        },
+        {
+          "q": "catchpoint-endpointdevice-api",
+          "n": 3
+        },
+        {
+          "q": "coinlayer",
+          "n": 3
+        },
+        {
+          "q": "couchbase-analytics-configuration-api",
+          "n": 3
+        },
+        {
+          "q": "dosespot-interactions-api",
+          "n": 3
+        },
+        {
+          "q": "gitlab-migrations-api",
+          "n": 3
+        },
+        {
+          "q": "http://mxlobo.com",
+          "n": 3
+        },
+        {
+          "q": "increase-wire-drawdown-requests-api",
+          "n": 3
+        },
+        {
+          "q": "insider-onsite-api",
+          "n": 3
+        },
+        {
+          "q": "jointhestudentlife-com-deals-api",
+          "n": 3
+        },
+        {
+          "q": "juniper-msps-admins-api",
+          "n": 3
+        },
+        {
+          "q": "microsoft-graph-agreement-files-api",
+          "n": 3
+        },
+        {
+          "q": "mist-ai-orgs-guests-api",
+          "n": 3
+        },
+        {
+          "q": "mono-co-lookup-api",
+          "n": 3
+        },
+        {
+          "q": "ninjaone-users-api",
+          "n": 3
+        },
+        {
+          "q": "xentral-tax-account-mapping-api",
+          "n": 3
+        },
+        {
+          "q": "abacatepay-checkouts-api",
+          "n": 2
+        },
+        {
+          "q": "akeneo-mapping-schema-for-products-api",
+          "n": 2
+        },
+        {
+          "q": "amazon-iot-greengrass-role-api",
+          "n": 2
+        },
+        {
+          "q": "amazon-trusted-advisor-operations-api",
+          "n": 2
+        },
+        {
+          "q": "anomaly-detection-ilm-api",
+          "n": 2
+        },
+        {
+          "q": "arthur-online-task-api",
+          "n": 2
+        },
+        {
+          "q": "avoindata-prh-fi-description-api",
+          "n": 2
+        },
+        {
+          "q": "aztec-energy-reinitialiser-mot-de-passe-api",
+          "n": 2
+        },
+        {
+          "q": "azure-ai-search-knowledgesources-api",
+          "n": 2
+        },
+        {
+          "q": "azure-networking-services-staticmembers-api",
+          "n": 2
+        },
+        {
+          "q": "bigcommerce-checkout-store-credit-api",
+          "n": 2
+        },
+        {
+          "q": "bookmysh",
+          "n": 2
+        },
+        {
+          "q": "bookmyshow",
+          "n": 2
+        },
+        {
+          "q": "cloudflare-email-security-settings-api",
+          "n": 2
+        },
+        {
+          "q": "confluent-clusters-srcm-v2-api",
+          "n": 2
+        },
+        {
+          "q": "demand",
+          "n": 2
+        },
+        {
+          "q": "DEPIX",
+          "n": 2
+        },
+        {
+          "q": "dropbox-faxline-api",
+          "n": 2
+        },
+        {
+          "q": "droplinked-com-api",
+          "n": 2
+        },
+        {
+          "q": "dyno-assets-api",
+          "n": 2
+        },
+        {
+          "q": "eightfold-ai-approval-workflow-api",
+          "n": 2
+        },
+        {
+          "q": "erply-matrix-product-variation-api",
+          "n": 2
+        },
+        {
+          "q": "finicity-connect-api",
+          "n": 2
+        },
+        {
+          "q": "General Motors",
+          "n": 2
+        },
+        {
+          "q": "hmcts",
+          "n": 2
+        },
+        {
+          "q": "huggingbay-xyz-downloads-api",
+          "n": 2
+        },
+        {
+          "q": "icypeas",
+          "n": 2
+        },
+        {
+          "q": "incentivio-preset-order-controller-api",
+          "n": 2
+        },
+        {
+          "q": "jane-app-documentuploads-api",
+          "n": 2
+        },
+        {
+          "q": "jnexum-com-opiniao-api",
+          "n": 2
+        },
+        {
+          "q": "jnexum-com-planos-api",
+          "n": 2
+        },
+        {
+          "q": "johnsessentials-com-agent-api",
+          "n": 2
+        },
+        {
+          "q": "jumpseller-com-customers-api",
+          "n": 2
+        },
+        {
+          "q": "juniper-orgs-wlan-templates-api",
+          "n": 2
+        },
+        {
+          "q": "ktemia",
+          "n": 2
+        },
+        {
+          "q": "microsoft-azure-execution-api",
+          "n": 2
+        },
+        {
+          "q": "microsoft-azure-usageaggregates-api",
+          "n": 2
+        },
+        {
+          "q": "nylas-smart-compose-api",
+          "n": 2
+        },
+        {
+          "q": "Office Furniture",
+          "n": 2
+        },
+        {
+          "q": "OSTTRA",
+          "n": 2
+        },
+        {
+          "q": "palo-alto-networks-idp-api",
+          "n": 2
+        },
+        {
+          "q": "qobuz",
+          "n": 2
+        },
+        {
+          "q": "raise cash",
+          "n": 2
+        },
+        {
+          "q": "relevance",
+          "n": 2
+        },
+        {
+          "q": "rightsline-lists-api",
+          "n": 2
+        },
+        {
+          "q": "rightsline-templates-api",
+          "n": 2
+        },
+        {
+          "q": "sequin-io-backfills-api",
+          "n": 2
+        },
+        {
+          "q": "shufti-pro-verification-api",
+          "n": 2
+        },
+        {
+          "q": "thordata",
+          "n": 2
+        },
+        {
+          "q": "vastdata-dns-api",
+          "n": 2
+        },
+        {
+          "q": "Voiceover",
+          "n": 2
+        },
+        {
+          "q": "weather-gov-icons-api",
+          "n": 2
+        },
+        {
+          "q": "workday-extend-orchestrations-api",
+          "n": 2
+        },
+        {
+          "q": "zenoti",
+          "n": 2
+        },
+        {
+          "q": "zest-equity-system-api",
+          "n": 2
+        },
+        {
+          "q": "zopa-accounts-api",
+          "n": 2
+        },
+        {
+          "q": "*",
+          "n": 1
+        },
+        {
+          "q": "0901.21.00",
+          "n": 1
+        },
+        {
+          "q": "0xinsider-com-usage-api",
+          "n": 1
+        },
+        {
+          "q": "1023447992",
+          "n": 1
+        },
+        {
+          "q": "1024659212",
+          "n": 1
+        },
+        {
+          "q": "1f916-rail-api",
+          "n": 1
+        },
+        {
+          "q": "304notfound-com-answer-api",
+          "n": 1
+        },
+        {
+          "q": "3plcentral-orders-api",
+          "n": 1
+        },
+        {
+          "q": "466632418",
+          "n": 1
+        },
+        {
+          "q": "491090647",
+          "n": 1
+        },
+        {
+          "q": "509566648",
+          "n": 1
+        },
+        {
+          "q": "5xer-com-calendar-api",
+          "n": 1
+        },
+        {
+          "q": "634916357",
+          "n": 1
+        },
+        {
+          "q": "652216918",
+          "n": 1
+        },
+        {
+          "q": "720429723",
+          "n": 1
+        },
+        {
+          "q": "794528182",
+          "n": 1
+        },
+        {
+          "q": "813660771",
+          "n": 1
+        }
+      ],
+      "upgrade_demand": [
+        {
+          "resource": "stats",
+          "n": 17
+        },
+        {
+          "resource": "guide",
+          "n": 5
+        },
+        {
+          "resource": "searches",
+          "n": 2
+        }
+      ],
+      "by_tier": {
+        "free": 12716,
+        "site": 3188,
+        "internal": 469,
+        "owner": 24026,
+        "pro": 23
+      },
+      "by_surface": {
+        "api": 38371,
+        "mcp": 2051
+      }
     }
   ]
 }
