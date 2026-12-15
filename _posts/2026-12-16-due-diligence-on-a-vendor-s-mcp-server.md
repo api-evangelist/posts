@@ -1,7 +1,7 @@
 ---
 published: true
 layout: post
-title: 'Due Diligence on a Vendor's MCP Server'
+title: "Due Diligence on a Vendor's MCP Server"
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/due-diligence-on-a-vendor-s-mcp-server.png
 date: '2026-12-16 12:00:00 +0000'
 author: Kin Lane

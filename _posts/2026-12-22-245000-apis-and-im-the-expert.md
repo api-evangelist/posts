@@ -1,7 +1,7 @@
 ---
 published: true
 layout: post
-title: '245,000 APIs and I'm the Expert'
+title: "245,000 APIs and I'm the Expert"
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/245000-apis-and-im-the-expert.png
 date: 2026-12-22 16:00:00 +0000
 author: Kin Lane

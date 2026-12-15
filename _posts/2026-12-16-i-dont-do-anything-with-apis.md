@@ -1,7 +1,7 @@
 ---
 published: true
 layout: post
-title: 'I Don't Do Anything With APIs'
+title: "I Don't Do Anything With APIs"
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/i-dont-do-anything-with-apis.png
 date: 2026-12-16 16:00:00 +0000
 author: Kin Lane

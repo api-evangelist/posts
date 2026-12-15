@@ -4,6 +4,7 @@ layout: post
 title: 'The Dark Side Of The API Economy'
 date: 2026-12-17 14:00:00 +0000
 author: Kin Lane
+image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/the-dark-side-of-the-api-economy.png
 tags:
   - API Economy
   - Dark Side Of The API Economy

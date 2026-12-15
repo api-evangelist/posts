@@ -1,7 +1,7 @@
 ---
 published: true
 layout: post
-title: 'The Developers Who Don't Know They're Doing APIs'
+title: "The Developers Who Don't Know They're Doing APIs"
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/the-developers-who-dont-know-theyre-doing-apis.png
 date: 2026-12-23 16:00:00 +0000
 author: Kin Lane
