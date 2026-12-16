@@ -76,6 +76,8 @@ Of 13,178 providers on apis.io that expose inference:
 - publish a route to appeal or correct: **47**
 - publish a privacy policy: 9,973 (75.7%)
 
+These are what our catalog has found, so they are floors. A hand check of 30 well-known AI providers on 16 December found more on their own pages: 23 publish a data-request route, 6 an AI-transparency commitment (C2PA, SynthID or a disclosure), 3 a training-data summary, and 1 a real age-assurance mechanism. The gap is partly ours: we are teaching the harvest to look on safety pages, help centers and model cards.
+
 In their API contracts, of 3,579 inference providers with an OpenAPI: 8 mention C2PA content credentials, 37 flag AI-generated output, 20 carry a disclosure field; 846 name the model in the response.
 
 ---
