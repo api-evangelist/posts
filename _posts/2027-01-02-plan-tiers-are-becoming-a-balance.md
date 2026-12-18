@@ -32,7 +32,7 @@ That is the important change. A plan tier bundles a price, a quota and a commitm
 
 ## Most APIs only got halfway
 
-We swept the [APIs.io](https://apis.io) catalog. 954 providers talk about prepaid credit or a balance, and another 242 sell credit packs. Prepaying is everywhere. Only 93 providers add the safety rails, auto-recharge or a spend limit, on top of the prepaid balance. Only 22 let you turn auto-recharge on through their API.
+We swept the [APIs.io](https://apis.io) catalog. 954 providers talk about prepaid credit or a balance, and another 242 sell credit packs. Prepaying is everywhere. Only 89 providers add the safety rails, auto-recharge or a spend limit, on top of the prepaid balance. Only 22 let you turn auto-recharge on through their API.
 
 The rails are what matter. A balance with no auto-recharge stops my work at two in the morning. A balance with auto-recharge and no cap is a credit card with no limit. Both have to be there, and both have to be something my code can set. More and more, it is my agents spending this money, not me in a dashboard.
 
