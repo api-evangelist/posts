@@ -1,7 +1,7 @@
 ---
 published: true
 layout: post
-title: 'I Can't Segment What I Spend on APIs'
+title: "I Can't Segment What I Spend on APIs"
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/i-cant-segment-what-i-spend-on-apis.png
 date: 2026-12-31 16:00:00 +0000
 author: Kin Lane
