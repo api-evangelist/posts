@@ -2,7 +2,7 @@
 published: true
 layout: post
 title: "One MCP Server Per Job Is API Governance Showing Up Where Agents Are"
-image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/one-mcp-server-per-job-is-api-governance-showing-up-where-agents-are.png
+image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/one-mcp-server-per-job-is-api-governance-showing-up-where-agents-are.png?v=2
 date: 2026-12-17 20:00:00 +0000
 author: Kin Lane
 tags:
