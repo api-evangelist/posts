@@ -10,14 +10,7 @@ sub: Business of APIs
 <div class="row gx-xl-9">
   <div class="col-12">
     <section>
-
-      <div class="d-flex align-items-center mb-5">
-        <img src="https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/section-business-of-apis.png" alt="{{ page.title }}" class="rounded shadow-sm me-4 flex-shrink-0" width="120" height="120" style="width:120px;height:120px;object-fit:cover;">
-        <div>
-          <h1 class="fs-3 mb-2">{{ page.title }}</h1>
-          <p class="lead text-muted mb-0">{{ page.summary }}</p>
-        </div>
-      </div>
+      <h1 class="visually-hidden">{{ page.title }}</h1>
 
       {% assign book = site.data.books | where: "slug", "business-of-apis" | first %}
       {% include book-card.html book=book hide_section=true %}
