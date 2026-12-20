@@ -3,7 +3,7 @@ published: true
 layout: post
 title: 'What The Secondary Market Says About Programmable Companies'
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/what-the-secondary-market-says-about-programmable-companies.png
-date: 2027-01-21 15:30:00 +0000
+date: 2027-01-06 15:30:00 +0000
 author: Kin Lane
 tags:
   - Secondary Market
