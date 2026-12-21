@@ -31,7 +31,7 @@ This is the part I got wrong. The weekly census looked for Protected Resource Me
 
 Another **146** point somewhere else entirely. Zoom's MCP server at `mcp.zoom.us` sends clients to metadata on `zoom.us`. Zillow's sends them to an AWS Bedrock AgentCore gateway with a Cognito user pool behind it. A client following the header gets there fine. Our census deliberately does not count metadata on a different host, because a header pointing at someone else's document is not the server vouching for itself, and I would rather undercount than credit the wrong party.
 
-The fix is in the probe now: root, then the path, then the header, the way a client does it. It moved every number in this series. Protected Resource Metadata went from 7,361 to 7,788 providers, CIMD from 3,763 to 3,914 and ID-JAG from 112 to 139. The earlier posts carry the corrected figures. If you build a scanner for this, start from the `WWW-Authenticate` header and not from a well-known path, and you will skip my mistake.
+The fix is in the probe now: root, then the path, then the header, the way a client does it. It moved every number in this series. Protected Resource Metadata went from 7,361 to 7,912 providers, CIMD from 3,763 to 3,945 and ID-JAG from 112 to 142. The earlier posts carry the corrected figures. If you build a scanner for this, start from the `WWW-Authenticate` header and not from a well-known path, and you will skip my mistake.
 
 ## Then the authorization server
 

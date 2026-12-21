@@ -14,7 +14,7 @@ tags:
   - Agent Identity in the Wild
 ---
 
-In [the scoreboard](/2026/12/22/agent-identity-in-the-wild-the-scoreboard/) I counted 3,914 providers advertising [Client ID Metadata Documents](https://apis.io/standards/client-id-metadata-document/) (CIMD), the part of the OpenID Foundation interop that Gartner singled out: a way to identify an AI agent without pre-registering it with every server it calls. My first count was 2,406 website hosts, and the reason it was too low is the most interesting thing I learned putting this series together. It was too low twice, in fact.
+In [the scoreboard](/2026/12/22/agent-identity-in-the-wild-the-scoreboard/) I counted 3,945 providers advertising [Client ID Metadata Documents](https://apis.io/standards/client-id-metadata-document/) (CIMD), the part of the OpenID Foundation interop that Gartner singled out: a way to identify an AI agent without pre-registering it with every server it calls. My first count was 2,406 website hosts, and the reason it was too low is the most interesting thing I learned putting this series together. It was too low twice, in fact.
 
 ## The first count looked in the wrong place
 
@@ -25,8 +25,8 @@ So on 21 December I probed the 4,948 MCP, API and authorization-server hosts tha
 Then I found the second hole. My first pass looked for that metadata only at the root of each host. Many servers publish it under their endpoint's path instead (`mcp.sentry.dev/.well-known/oauth-protected-resource/mcp`), as RFC 9728 allows, and tell clients where it is in the `WWW-Authenticate` header of a 401. That is how an MCP client finds it, so it is now how we do: root, path, and header.
 
 - **Website hosts advertising CIMD:** 2,406
-- **MCP and API hosts advertising CIMD:** 920 more
-- **Providers in the APIs.io catalog advertising CIMD on at least one host:** **3,914**, up from 3,164 counted by website root alone
+- **MCP and API hosts advertising CIMD:** 951 more
+- **Providers in the APIs.io catalog advertising CIMD on at least one host:** **3,945**, up from 3,164 counted by website root alone
 
 Measuring only the website root missed about one provider in five, and it missed the biggest names. The weekly census now reads MCP hosts the same way, so this is the number going forward.
 
@@ -57,6 +57,6 @@ Two more things stand out:
 
 ## What this does not tell you
 
-Advertising `client_id_metadata_document_supported: true` means the authorization server says it will fetch and trust a client's metadata document. It does not tell you what policy it applies once it has it, which is the part enterprises actually care about, and the part the [ID-JAG](https://apis.io/standards/id-jag/) half of the interop is for. That is the next post: the 139 providers that advertise ID-JAG, from Notion and Asana to Linear and Datadog, by name.
+Advertising `client_id_metadata_document_supported: true` means the authorization server says it will fetch and trust a client's metadata document. It does not tell you what policy it applies once it has it, which is the part enterprises actually care about, and the part the [ID-JAG](https://apis.io/standards/id-jag/) half of the interop is for. That is the next post: the 142 providers that advertise ID-JAG, from Notion and Asana to Linear and Datadog, by name.
 
 Every CIMD adopter is listed, with a link to the document we read, at [apis.io/client-id-metadata-document/](https://apis.io/client-id-metadata-document/). If you advertise CIMD and we missed you, tell me which host to look at.

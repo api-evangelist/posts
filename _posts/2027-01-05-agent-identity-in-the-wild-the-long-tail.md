@@ -14,23 +14,23 @@ tags:
   - Agent Identity in the Wild
 ---
 
-The first four posts in this series covered the standards with big numbers: [Protected Resource Metadata and client registration](/2027/01/02/agent-identity-in-the-wild-how-an-agent-finds-the-door/) in the thousands, [CIMD](/2026/12/26/agent-identity-in-the-wild-who-is-behind-cimd/) near four thousand, [ID-JAG](/2026/12/29/agent-identity-in-the-wild-the-id-jag-early-movers/) at 139. This one is about the rows further down [the scoreboard](/2026/12/22/agent-identity-in-the-wild-the-scoreboard/), Token Exchange, CIBA and auth.md. They are small, and each one answers a question about agents that the big standards leave open: how an agent acts *on behalf of* someone, how it asks a human for permission when the human is not in front of it, and how it gets an identity with no human involved at all.
+The first four posts in this series covered the standards with big numbers: [Protected Resource Metadata and client registration](/2027/01/02/agent-identity-in-the-wild-how-an-agent-finds-the-door/) in the thousands, [CIMD](/2026/12/26/agent-identity-in-the-wild-who-is-behind-cimd/) near four thousand, [ID-JAG](/2026/12/29/agent-identity-in-the-wild-the-id-jag-early-movers/) at 142. This one is about the rows further down [the scoreboard](/2026/12/22/agent-identity-in-the-wild-the-scoreboard/), Token Exchange, CIBA and auth.md. They are small, and each one answers a question about agents that the big standards leave open: how an agent acts *on behalf of* someone, how it asks a human for permission when the human is not in front of it, and how it gets an identity with no human involved at all.
 
-## Token Exchange: 299 providers, and the platforms carry a third
+## Token Exchange: 308 providers, and the platforms carry a third
 
-[OAuth Token Exchange](https://apis.io/standards/token-exchange/) (RFC 8693) lets a service trade one token for another, typically to act on behalf of a user with a narrower token than the one it was handed. It is also the grant ID-JAG is built on. On 20 and 21 December, **299 providers on 311 hosts** listed it in their authorization server metadata, and 129 of those hosts are MCP servers.
+[OAuth Token Exchange](https://apis.io/standards/token-exchange/) (RFC 8693) lets a service trade one token for another, typically to act on behalf of a user with a narrower token than the one it was handed. It is also the grant ID-JAG is built on. On 20 and 21 December, **308 providers on 320 hosts** listed it in their authorization server metadata, and 132 of those hosts are MCP servers.
 
 I read the authorization server metadata behind every one of them. **185** run their own server: [Twilio](https://apis.io/providers/twilio/) on `id.twilio.com`, PostHog, MongoDB, Hugging Face, Atlassian, Optimizely, Amplitude, Medplum and Recorded Future among them. The rest come from platforms: **61** are [Auth0](https://apis.io/providers/auth0/) tenants, **56** are [WorkOS](https://apis.io/providers/workos/) AuthKit, and 6 are Descope. Token Exchange is one of the places where a product's choice of identity vendor decides what it advertises.
 
-It also travels with ID-JAG. 101 of the 147 hosts advertising ID-JAG also list Token Exchange, which is what you would expect from the specification, and what you would hope to see if the enterprise-managed path is being built properly rather than bolted on.
+It also travels with ID-JAG. 102 of the 150 hosts advertising ID-JAG also list Token Exchange, which is what you would expect from the specification, and what you would hope to see if the enterprise-managed path is being built properly rather than bolted on.
 
-## CIBA: 102 providers asking a human from a distance
+## CIBA: 104 providers asking a human from a distance
 
 [Client-Initiated Backchannel Authentication](https://apis.io/standards/ciba/) is the OpenID flow for "the agent needs approval, so send the person a push notification and wait." It was designed for call centers and banking. It turns out to be exactly what an agent needs before it does something expensive or irreversible.
 
-**102 providers on 104 hosts** advertise a backchannel authentication endpoint. **60** of those hosts are Auth0 tenants, which is Auth0 shipping asynchronous authorization as part of its agent tooling, and 6 are Descope. The **37** that run CIBA on their own servers are the more telling list: [Twilio](https://apis.io/providers/twilio/), [FactSet](https://apis.io/providers/factset/), [The Trade Desk](https://apis.io/providers/trade-desk/), [You.com](https://apis.io/providers/you-com/), [Karbon](https://apis.io/providers/karbonhq/), Linktree, CM.com, SurrealDB, Lightrun, Signal AI, Persado, Zywave and b.well. Financial data, advertising spend, accounting, health records: the places where you want a human to tap "approve" before the agent goes ahead.
+**104 providers on 106 hosts** advertise a backchannel authentication endpoint. **60** of those hosts are Auth0 tenants, which is Auth0 shipping asynchronous authorization as part of its agent tooling, and 6 are Descope. The **37** that run CIBA on their own servers are the more telling list: [Twilio](https://apis.io/providers/twilio/), [FactSet](https://apis.io/providers/factset/), [The Trade Desk](https://apis.io/providers/trade-desk/), [You.com](https://apis.io/providers/you-com/), [Karbon](https://apis.io/providers/karbonhq/), Linktree, CM.com, SurrealDB, Lightrun, Signal AI, Persado, Zywave and b.well. Financial data, advertising spend, accounting, health records: the places where you want a human to tap "approve" before the agent goes ahead.
 
-CIBA almost never stands alone. 95 of the 104 hosts also advertise Token Exchange and 77 also advertise ID-JAG. A provider that offers CIBA has usually built the whole delegated-agent stack.
+CIBA almost never stands alone. 96 of the 106 hosts also advertise Token Exchange and 78 also advertise ID-JAG. A provider that offers CIBA has usually built the whole delegated-agent stack.
 
 ## The grants people are inventing
 
@@ -53,10 +53,10 @@ The adopters are almost entirely developer tools and API-first startups: WorkOS 
 
 ## A note on device grants
 
-One row I left off the scoreboard: the OAuth Device Authorization Grant, the "go to this URL and enter this code" flow built for TVs, is advertised by [619 providers](https://apis.io/device-authorization-grant/), Google's MCP servers and GitHub among them. It has become the fallback for agents running in a terminal or a headless box, and it is more widely offered than CIBA by six to one.
+One row I left off the scoreboard: the OAuth Device Authorization Grant, the "go to this URL and enter this code" flow built for TVs, is advertised by [636 providers](https://apis.io/device-authorization-grant/), Google's MCP servers and GitHub among them. It has become the fallback for agents running in a terminal or a headless box, and it is more widely offered than CIBA by six to one.
 
 ## What these numbers are not
 
-Listing a grant means an authorization server says it supports it. It does not tell you which clients are allowed to use it, and for CIBA in particular, whether anyone has wired a real approval channel behind the endpoint. A third of Token Exchange and most of CIBA are platform tenants, where the capability may be on by default. I would rather say that than imply 102 companies made a decision about backchannel authentication.
+Listing a grant means an authorization server says it supports it. It does not tell you which clients are allowed to use it, and for CIBA in particular, whether anyone has wired a real approval channel behind the endpoint. A third of Token Exchange and most of CIBA are platform tenants, where the capability may be on by default. I would rather say that than imply 104 companies made a decision about backchannel authentication.
 
 What the long tail does show is where the open questions about agents are being answered in production: delegation, asynchronous consent, and identity without a human. Each provider listed here is linked from [apis.io/token-exchange/](https://apis.io/token-exchange/), [apis.io/ciba/](https://apis.io/ciba/) and the [standard pages](https://apis.io/standards/auth-md/), with the document we read. Next in the series is AAuth, the newest and smallest row of all.

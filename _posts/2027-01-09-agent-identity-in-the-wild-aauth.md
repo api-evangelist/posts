@@ -41,7 +41,7 @@ So AAuth is where agent identity was a year ago for MCP authorization: a specifi
 
 The comparison with the other rows explains the number better than anything I could say about AAuth itself.
 
-CIMD reached 3,914 providers and ID-JAG 139 largely because each one is a field in an OAuth metadata document that Auth0, WorkOS, Descope, Supabase and Shopify can turn on for every customer at once. A provider gets them by being on a current identity platform. AAuth gives you nothing that way. A resource has to verify HTTP Message Signatures on every request, an agent has to sign them, and the person and access servers have to exist for the consent half to work. No identity platform in our data has shipped AAuth as a checkbox yet, and until one does, adoption will be counted one provider at a time.
+CIMD reached 3,914 providers and ID-JAG 142 largely because each one is a field in an OAuth metadata document that Auth0, WorkOS, Descope, Supabase and Shopify can turn on for every customer at once. A provider gets them by being on a current identity platform. AAuth gives you nothing that way. A resource has to verify HTTP Message Signatures on every request, an agent has to sign them, and the person and access servers have to exist for the consent half to work. No identity platform in our data has shipped AAuth as a checkbox yet, and until one does, adoption will be counted one provider at a time.
 
 The two third-party deployers also show where it fits first. IPinfo is an open data API that wants agents to use it without creating accounts. get4agent is a marketplace that needs to know which agent is spending whose money. Both are cases where *which agent is this, and who stands behind it* matters more than *which registered app is this*, and that is the case OAuth was never designed for.
 
@@ -51,6 +51,6 @@ We only see documents at public well-known paths on hosts in our catalog. AAuth 
 
 ## The series so far
 
-Five posts, one week of measurement. The client-identification half of the Gartner scenario has shipped to thousands of providers. The enterprise-managed half is live at 139, most of them the work tools enterprises already run. The plumbing underneath is wider than any single number, once you look under paths and behind headers. The long tail is where delegation, asynchronous consent and identity without a human are being worked out. And AAuth, the one that starts over, is measured at four.
+Five posts, one week of measurement. The client-identification half of the Gartner scenario has shipped to thousands of providers. The enterprise-managed half is live at 142, most of them the work tools enterprises already run. The plumbing underneath is wider than any single number, once you look under paths and behind headers. The long tail is where delegation, asynchronous consent and identity without a human are being worked out. And AAuth, the one that starts over, is measured at four.
 
 The census runs every week, and the [adoption numbers for every standard here](https://apis.io/standards/measurements/) are free to cite. The last post in the series turns to the gateways: Gartner has an AI Gateway Magic Quadrant on the way, so which of these documents do the gateway vendors serve on their own domains? If you run AAuth and we missed you, tell me the host and it goes in the probe.

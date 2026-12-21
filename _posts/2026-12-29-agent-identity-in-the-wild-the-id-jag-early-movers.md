@@ -19,9 +19,9 @@ tags:
 
 Gartner called that scenario the key to AI agents in the enterprise. Here is who has turned it on.
 
-## 139 providers, and they are the work tools
+## 142 providers, and they are the work tools
 
-On 20 and 21 December, 147 hosts belonging to 139 providers in the APIs.io catalog advertised ID-JAG in their OAuth authorization server metadata, all but one as an `authorization_grant_profiles_supported` entry of `urn:ietf:params:oauth:grant-profile:id-jag`. Only 26 of those hosts are websites. **121 are MCP servers.** ID-JAG is being shipped as the way an enterprise lets agents into a product's MCP server, which is precisely the Gartner scenario.
+On 20 and 21 December, 150 hosts belonging to 142 providers in the APIs.io catalog advertised ID-JAG in their OAuth authorization server metadata, all but one as an `authorization_grant_profiles_supported` entry of `urn:ietf:params:oauth:grant-profile:id-jag`. Only 26 of those hosts are websites. **124 are MCP servers.** ID-JAG is being shipped as the way an enterprise lets agents into a product's MCP server, which is precisely the Gartner scenario.
 
 Read the list and it is the software an enterprise already runs:
 
@@ -42,11 +42,11 @@ The issuer in each authorization metadata document says who actually runs the au
 
 ## It comes as a package
 
-ID-JAG rarely arrives alone. Of the 147 hosts:
+ID-JAG rarely arrives alone. Of the 150 hosts:
 
-- **101** also advertise OAuth Token Exchange (RFC 8693), the grant ID-JAG is built on.
-- **101** also offer Dynamic Client Registration.
-- **97** also advertise CIMD.
+- **102** also advertise OAuth Token Exchange (RFC 8693), the grant ID-JAG is built on.
+- **102** also offer Dynamic Client Registration.
+- **99** also advertise CIMD.
 
 These providers are not picking one model. They support today's MCP client registration, tomorrow's URL-based client identity, and the enterprise-managed path, all at once, and let the client choose.
 
@@ -60,4 +60,4 @@ A grant profile listed in metadata means the authorization server says it will a
 
 What I can say is that the enterprise-managed half of agent authorization is not a lab exercise. It is advertised in production by the tools most knowledge workers have open right now. The next post goes underneath it, to the Protected Resource Metadata and client registration plumbing every one of these servers is standing on.
 
-Two catalog notes from this one: `mcp.slack.com` was filed under Screenhero, the company Slack acquired in 2015, and `mcp.spscommerce.com` under one of SPS Commerce's retail customers. Those were our mistakes, and both are fixed. And the first draft of this post counted 112 providers, because our probe only looked for metadata at the root of each host; 27 more publish it under their MCP endpoint's path, Brex, PagerDuty and Supabase among them. If you advertise ID-JAG and we missed you, tell me which host to look at.
+Two catalog notes from this one: `mcp.slack.com` was filed under Screenhero, the company Slack acquired in 2015, and `mcp.spscommerce.com` under one of SPS Commerce's retail customers. Those were our mistakes, and both are fixed. And the first draft of this post counted 112 providers, because our probe only looked for metadata at the root of each host; 30 more publish it under their MCP endpoint's path or alongside a single-page web app that our probe used to distrust, Brex, PagerDuty and Supabase among them. If you advertise ID-JAG and we missed you, tell me which host to look at.
