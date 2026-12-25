@@ -8,8 +8,8 @@
 # All weights and point values are tunable. Keep this file the single source
 # of truth for the rubric — code that scores providers should read from here.
 
-schema_version: 0.27.0
-last_updated: '2026-11-06'
+schema_version: 0.43.0
+last_updated: '2026-12-21'
 maintainer: kin@apievangelist.com
 
 # The public "what changed" note. The apis.io /rating/ page renders this rather than
@@ -19,31 +19,20 @@ maintainer: kin@apievangelist.com
 # checked against schema_version by test_rubric_record.py: a rubric cannot reach a
 # rebuild carrying the previous release's story.
 release_note:
-  version: 0.27.0
+  version: 0.43.0
   body: |
-    Three changes. No provider goes down.
+    Three new checks, all additive (N/A where the provider ships nothing to judge). Agent Readiness gains
+    per_operation_cost_declared (roadmap#1238, slot 33) and ratelimit_headers_declared (roadmap#1239, slot
+    34), 2 points each, graded: a first-party OpenAPI that publishes a machine-readable cost per operation, or
+    the IETF RateLimit / RateLimit-Policy response headers (full) or only the earlier draft names (partial).
+    Vendor X-RateLimit-* does not earn the second; it is already credited by rate_limit_signal. The
+    open-source portfolio gains os_registry_release_agree (roadmap#1281, 6 points): the share of compared
+    packages whose latest registry version equals the repo's latest stable GitHub release, with a pair more
+    than one major apart set aside. Full-catalog snapshots of 0.42.1 and 0.43.0 (57,899 providers each): 420
+    providers earn the cost check (346 full, 74 partial) and 495 the header check (315 full, 180 partial);
+    no provider changes composite band, 49 composites move by at most 0.7, and 10 providers move up an
+    agent band (8 agent-aware to agent-ready, 2 agent-ready to agent-native). Band cuts unchanged.
 
-    Contract provenance: the first-party share of a provider's OpenAPI corpus now pays. 0.23.0 lowered
-    `unknown` to 0.90 so declared authorship would be worth something, but an OpenAPI corpus had no
-    first-party state: a spec stamped `method: harvested` against the provider's own source was
-    credited like an unmarked one, and a corpus with a few derived specs slid down from 0.90. The
-    first-party share now lifts the credit from 0.90 toward 1.00; derived, scaffold and
-    platform-generated corpora are unchanged.
-
-    Contract governance: overlay_published becomes graded (roadmap#809). A hosted OpenAPI Overlay still
-    earns the full 4 points. A provider with no Overlay but with PUBLIC evidence of a CI-enforced spec
-    bundling pipeline -- a Redocly, Fern or Speakeasy config run by a pull_request workflow in its own
-    GitHub org -- now earns half. Linters (Spectral) and SDK generators do not count: they govern or
-    consume the contract, they do not produce it. Evidence is probed read-only from public GitHub and
-    recorded in _data/spec-pipeline.json.
-
-    Agent readiness: a live x402 payment challenge now earns agentic commerce, graded like UCP and ACP.
-    The probe sends an unauthenticated GET, requires a 402 with protocol evidence, refuses catch-all
-    hosts, and pays nothing. Results are recorded in _data/x402-adoption.json.
-
-    Modelled 2026-11-04 on the full catalog of 37,880 providers, same pages under both rubrics.
-    Composite: 2,213 move, all up, median +1.1, at most +2.2; 155 band changes, all upward. Agent
-    readiness: 8 move, all up, at most +3.9; no agent band changes. No band is re-cut.
 aliases:
   # 0.13 (roadmap#71) — the Examples family. A provider publishing a separate example
   # corpus wired `Examples` in good faith and it was read by NOTHING; four spellings of
@@ -176,6 +165,33 @@ aliases:
 # the pitch. A checklist that promises points a provider cannot earn by doing
 # what it says is worse than one that under-promises. roadmap#30.
 # ---------------------------------------------------------------------------
+conformance_id_aliases:
+  # 0.37.0 (roadmap#1257) -- the spellings providers actually write in conformance/*.yml, mapped to the
+  # id a regime's `standards:` list names. Matching is exact after lower-casing and `_`/space -> `-`,
+  # so every accepted alternative is listed here and nowhere else. Measured 2026-12-15 on `conforms:
+  # true` entries: fapi-1.0-advanced 16, openid-ciba 14, obie-read-write 10, tmforum-open-api 6 and
+  # cdr-consumer-data-standards 26 all earned nothing before this block.
+  ciba: [openid-ciba, oidc-ciba, openid-connect-ciba, ciba-client-initiated-backchannel-authentication,
+         ciba-backchannel-authentication]
+  tm-forum-open-api: [tmforum-open-api, tm-forum, tmforum, tmf-open-api, tm-forum-open-apis]
+  gsma-open-gateway: [open-gateway, gsma-opengateway]
+  fapi-1-advanced: [fapi-1.0-advanced, fapi-1-0-advanced, fapi-1.0, fapi-1, fapi1-advanced, fapi-1.0-advanced-final]
+  fapi-2: [fapi-2.0, fapi2, fapi-2-0, fapi-2.0-security-profile, fapi-2-security-profile]
+  uk-open-banking: [open-banking-uk, uk-open-banking-read-write]
+  cdr-banking: [cdr-open-banking]
+  consumer-data-standards: [cdr-consumer-data-standards, consumer-data-standards-au, au-cdr-consumer-data-standards,
+                            cdr-consumer-data-standards-au, cds-au-consumer-data-standards, cds-consumer-data-standards,
+                            consumer-data-right, cdr-consumer-data-right, cdr]
+  berlin-group-nextgenpsd2: [berlin-group, nextgenpsd2, berlin-group-psd2]
+  smart-on-fhir: [smart-app-launch, smart-app-launch-v2, smart-app-launch-2.0.0, smart-backend-services]
+  green-button: [green-button-download-my-data, green-button-connect-my-data, green-button-espi]
+  espi: [naesb-req21-espi]
+conformance_id_prefixes:
+  # Version- or API-qualified ids that name one family: `camara-sim-swap` is CAMARA, `us-core-6.1.0` is
+  # US Core, `obie-read-write-3.1` is OBIE. Checked after the alias table.
+  - {prefix: camara-, id: camara}
+  - {prefix: us-core-, id: us-core}
+  - {prefix: obie-, id: obie}
 thresholds:
   multiple_apis: 3
   tags_present: 5
@@ -270,6 +286,7 @@ attribution:
   blog_present: index
   change_log_present: index
   cli_present: index
+  cli: index                   # 0.33.0 agent readiness; unprobed = n/a
   compliance_published: index
   console_or_sandbox: index
   deprecation_policy: index
@@ -317,6 +334,15 @@ attribution:
   os_contribution_guide: harvest
   os_releases: harvest
   os_code_of_conduct: harvest
+  os_install_verified_share: harvest
+  usage_api: harvest
+  model_metadata: harvest
+  per_operation_cost_declared: harvest
+  ratelimit_headers_declared: harvest
+  os_current_share: harvest
+  os_license_machine_readable: harvest
+  os_registry_release_agree: harvest
+  os_standalone_present: harvest
   agentic_access: harvest
   asyncapi_3_x: harvest
   asyncapi_present: harvest
@@ -366,6 +392,11 @@ attribution:
   agent_skills: frontier
   apis_json_self_hosted: frontier
   consent_identity: frontier
+  unattended_agent_grants: frontier
+  oss_agent_tooling: frontier
+  oss_license_coverage: frontier
+  mcp_registry_listing: frontier
+  reg_domain_security_posture: frontier
   dry_run_mode: frontier
   llms_txt_published: frontier
   mcp_server: frontier
@@ -1201,6 +1232,12 @@ industry_regulatory:
       authentication, and a security + disclosure posture.
     tags: [payments, payment, card, cards, acquiring, issuing, pci, pci-dss,
            merchant, checkout, wallet, payment gateway]
+    # 0.34.0 (roadmap#1249): `card` is a bare head noun in the strong tier. A provider tag CONTAINING
+    # one of these compounds (whole words, singularised) does not lend its words to THIS regime;
+    # whole-tag matches are unaffected. Measured from the catalog's own word-only `card` matches.
+    not_within: [trading card, card game, greeting card, business card, green card, sports card,
+                 handwritten card, christmas card, playing card, card database, card search,
+                 card price, card recognition]
     standards: [pci-dss, 3-d-secure, iso-20022, confirmation-of-payee, emv,
                 psd2-sca, open-payments]
   insurance:
@@ -1294,6 +1331,17 @@ industry_regulatory:
     tags: [telecom, telecommunications, telco, carrier, mobile network operator,
            mno, mvno, cpaas, sms, network api, camara,
            open gateway, sim, roaming, number verification, subscriber]
+    # 0.37.0 (roadmap#1259) -- `carrier`, `sim` and `subscriber` are bare nouns in the strong tier,
+    # which splits tags into words. Measured over the built provider pages: freight (`multi-carrier`,
+    # `motor carrier`, `carrier vetting`), airlines (`low cost carrier`), insurance (`carrier
+    # integration`), games (`sim racing`, `life sim`) and email (`subscriber management`) were all
+    # reaching the FCC/Ofcom/ACMA regime on the fragment. Telephony compounds (`sim swap`, `carrier
+    # billing`, `sim management`, `carrier lookup`, `iot sim`) are deliberately NOT listed.
+    not_within: [multi-carrier, multi carrier, low cost carrier, motor carrier, motor carriers, ocean carrier,
+                 carrier network, carrier rates, carrier sourcing, carrier platform, carrier search,
+                 carrier selection, carrier tools, carrier vetting, carrier solutions, carrier integration,
+                 carrier access, carrier intelligence, carrier data, carrier api, carrier downloads,
+                 sim racing, sim ops, life sim, subscriber management]
     standards: [camara, tm-forum-open-api, gsma-open-gateway, ciba, 3gpp, mef, etsi]
   energy_utilities:
     label: Energy & Utilities
@@ -1462,6 +1510,9 @@ industry_regulatory:
     label: AI & Biometrics
     specificity: 1
     yields_to_sectoral: true
+    # 0.39.0 -- its `standards` are ADDED to the matched regime's list for reg_named_standard_conformance
+    # when a provider's tags hit this regime's tags, so a sector regime never blinds a provider's AI standards.
+    standards_follow_tags: true
     regimes: ["EU AI Act Art. 5 + Annex III (biometrics)", "EU AI Act Art. 50 (transparency)",
               "EU AI Act Art. 53-55 (GPAI models)", "GDPR Art. 9 (biometric data)",
               "BIPA (Illinois)", "CUBI (Texas)", "TRAIGA (Texas)",
@@ -1662,7 +1713,7 @@ artifacts:
         label: Serves a .well-known surface
         facet: discoverability
         points: 6
-        rule: 'well-known/ carries an api-catalog, security.txt, a protected-resource doc, or an AAuth resource doc'
+        rule: 'the provider serves an api-catalog or a security.txt at /.well-known/ (probe-verified, negative control respected), or an apis.yml pointer names one; protected-resource and OAuth metadata have their own checks'
         description: >
           The provider serves machine entrypoints at RFC 8615 well-known paths — an
           api-catalog linkset (RFC 9727), a security.txt, an OAuth protected-resource
@@ -1699,7 +1750,7 @@ artifacts:
         label: Self-hosts the APIs.json index
         facet: discoverability
         points: 4
-        rule: 'apis.yml url points at a host the provider controls, not the catalog'
+        rule: 'an APIs.json index is served from the provider''s own host: a parsing document at /apis.json or /.well-known/apis.json, probe-verified behind a negative control (0.29.0, roadmap#1172)'
         description: >
           The provider serves its own APIs.json index from its own domain rather than
           being catalogued from the outside. `apis_yml_present` above rewards the index
@@ -1804,7 +1855,7 @@ artifacts:
         label: OpenAPI 3.1
         facet: contract_quality
         points: 5
-        rule: 'openapi version is 3.1.x'
+        rule: 'declared version >= 3.1 (a ladder since 0.29.0, roadmap#1169: a 3.2 contract earns this rung too)'
         description: >
           Published against 3.1, which aligns with modern JSON Schema and supports
           webhooks natively. Scored above 3.0 rather than instead of it.
@@ -1812,7 +1863,7 @@ artifacts:
         label: OpenAPI 3.0
         facet: contract_quality
         points: 3
-        rule: 'openapi version is 3.0.x'
+        rule: 'declared version >= 3.0 (a ladder since 0.29.0, roadmap#1169)'
         description: >
           Published against 3.0. Still widely tooled and a long way ahead of Swagger 2.0,
           but no longer where the specification is moving.
@@ -1934,7 +1985,7 @@ artifacts:
         facet: contract_quality
         points: 4
         graded: true
-        rule: 'share of operations carrying a request or response example'
+        rule: 'share of operations carrying an example/examples KEY on a request or response media type, a parameter, or the schema it references (one level of local $ref; 0.29.0, roadmap#1166). The word "example" in a description no longer counts.'
         description: >
           GRADED IN 0.6, previously a bit. As a boolean this check fired on a single token
           example anywhere in the document, which meant it ran near-universally across
@@ -2051,7 +2102,7 @@ artifacts:
         label: Publishes an AsyncAPI spec
         facet: contract_quality
         points: 12
-        rule: 'at least one api has spec_type == "AsyncAPI"'
+        rule: 'at least one api has spec_type == "AsyncAPI"; n/a without an event surface (0.29.0, roadmap#1171)'
         description: >
           At least one AsyncAPI document exists, describing the messaging or streaming
           surface with the same rigor the OpenAPI applies to the request/response one.
@@ -2091,7 +2142,7 @@ artifacts:
         label: Server security schemes
         facet: contract_quality
         points: 3
-        rule: 'securitySchemes defined for at least one server'
+        rule: 'components.securitySchemes defined, or a server declares its own security (0.29.0, roadmap#1171)'
         description: >
           At least one server declares how to authenticate against it.
 
@@ -2163,7 +2214,7 @@ artifacts:
         label: Publishes a FHIR CapabilityStatement
         facet: contract_quality
         points: 12
-        rule: 'a CapabilityStatement / Conformance resource is published'
+        rule: a document whose resourceType is CapabilityStatement is saved under fhir/, conformance/ or well-known/ (the file name alone does not count)
         description: >
           The server publishes its conformance statement. This is the FHIR equivalent of
           shipping an OpenAPI, and it is served at a well-known path by every conformant
@@ -2172,7 +2223,7 @@ artifacts:
         label: Broad resource coverage
         facet: contract_quality
         points: 6
-        rule: 'CapabilityStatement declares >= 20 resources'
+        rule: the CapabilityStatement declares >= 20 distinct rest[].resource[].type
         description: >
           Twenty or more resources declared — the difference between a server that
           supports Patient and Observation and one that supports a working clinical
@@ -2423,7 +2474,7 @@ artifacts:
         label: Rate limits documented
         facet: operational_transparency
         points: 8
-        rule: 'rate_limits[0].limit_count >= 1'
+        rule: 'max(rate_limits[].limit_count) >= 1 (0.32: every rate-limit artifact, not the first)'
         description: >
           Rate limits are published as machine-readable data. The heaviest award in this
           facet — undocumented limits are the most common cause of an integration that
@@ -2432,7 +2483,7 @@ artifacts:
         label: Rate limits detailed
         facet: operational_transparency
         points: 4
-        rule: 'rate_limits[0].limit_count >= 3'
+        rule: 'max(rate_limits[].limit_count) >= 3 (0.32: every rate-limit artifact, not the first)'
         description: >
           Three or more distinct limits, reflecting how the API actually tiers and
           throttles rather than a single blanket number.
@@ -2480,6 +2531,22 @@ artifacts:
         description: >
           A public roadmap, letting consumers plan against where the API is going rather
           than only where it is.
+
+      - id: deprecation_schedule
+        label: Deprecation policy as data
+        facet: operational_transparency
+        points: 2
+        rule: 'common[].type includes "DeprecationSchedule"'
+        description: >
+          0.28.0. The deprecation policy as a machine-readable document (API Commons deprecation-policy): notice period, support window and channels, quoted from the provider's own page. An agent can plan around a retirement only if it can read the schedule.
+
+      - id: sla_published
+        label: Service levels as data
+        facet: operational_transparency
+        points: 2
+        rule: 'sla/*.yml exists with x-apis-io-derivation.synthetic false'
+        description: >
+          0.28.0. An SLA4OAI document read from the provider's own SLA or status page. Synthetic documents never count (roadmap#1086).
 
   # -------------------------------------------------------------------------
   # Developer ergonomics — how easy is it to start using the API?
@@ -2565,10 +2632,12 @@ artifacts:
       - id: cli_present
         label: Command-line interface
         facet: developer_ergonomics
-        points: 3
-        rule: 'common[].type includes "CLI"'
+        points: 4
+        rule: 'common[].type includes "CLI", or (0.33.0) a cli/ capture whose method is not none/derived'
         description: >
-          A CLI, which is how the API gets used in scripts, CI, and exploration.
+          A CLI, which is how the API gets used in scripts, CI, exploration -- and, increasingly,
+          by agents with a shell. 0.33.0 raised it 3 -> 4, level with mcp_server_present, and
+          credits a real cli/ capture as well as the pointer.
       - id: console_or_sandbox
         label: Console or sandbox
         facet: developer_ergonomics
@@ -2640,7 +2709,7 @@ artifacts:
         label: Plans published
         facet: access_clarity
         points: 8
-        rule: 'plans[0].plan_count >= 1'
+        rule: 'max(plans[].plan_count) >= 1 (0.32: every plan artifact, not the first)'
         description: >
           Access plans exist as structured, machine-readable data rather than a pricing
           page a human has to interpret. The heaviest award in this facet.
@@ -2648,7 +2717,7 @@ artifacts:
         label: Multiple plans
         facet: access_clarity
         points: 4
-        rule: 'plans[0].plan_count >= 3'
+        rule: 'max(plans[].plan_count) >= 3 (0.32: every plan artifact, not the first)'
         description: >
           Three or more plans, describing a real tiering model — typically a free or
           trial tier through to production volume.
@@ -2656,7 +2725,7 @@ artifacts:
         label: Pricing published
         facet: access_clarity
         points: 4
-        rule: 'common[].type includes "Pricing"'
+        rule: 'a resolving Pricing pointer that is not a contact / demo / quote page, on a provider whose plans do not all read contact-for-price (0.29.0, roadmap#1168)'
         description: >
           Pricing is public. "Contact us" is an answer, but it is not this one.
       - id: sign_up_present
@@ -2714,6 +2783,54 @@ artifacts:
           A trust center consolidating security, compliance, and privacy posture into one
           place built for the person evaluating whether to depend on you.
 
+      - id: terms_machine_readable
+        label: Terms as data
+        facet: access_clarity
+        points: 2
+        rule: 'common[].type includes "UsageTerms"'
+        description: >
+          0.28.0. Terms of service as a machine-readable document (API Commons terms-of-service, an ODRL profile): permitted and prohibited use, caching, redistribution, notice periods, each quoted from the provider's page. The page alone is terms_of_service; this rewards what an agent can read before it agrees.
+
+      - id: privacy_machine_readable
+        label: Data processing as data
+        facet: access_clarity
+        points: 2
+        rule: 'common[].type includes "DataProcessing"'
+        description: >
+          0.28.0. The privacy policy as a machine-readable document (API Commons privacy-policy, a W3C DPV profile): data categories, retention, residency, subprocessors, DPA.
+
+      - id: attestations_published
+        label: Compliance attestations as data
+        facet: access_clarity
+        points: 2
+        rule: 'common[].type includes "Attestations"'
+        description: >
+          0.28.0. Certifications stated as data (API Commons compliance): framework, scope, period and how to get the report, quoted from the provider's trust or compliance page.
+
+      - id: eligibility_published
+        label: Eligibility as data
+        facet: access_clarity
+        points: 1
+        rule: 'common[].type includes "Eligibility"'
+        description: >
+          0.28.0. Who may use the API, as data (API Commons eligibility): countries served and excluded, entity types, verification required.
+
+      - id: ai_preferences_published
+        label: AI usage preferences as data
+        facet: access_clarity
+        points: 1
+        rule: 'common[].type includes "AIPreferences"'
+        description: >
+          0.28.0. The provider's stated position on AI training, inference and agent use, as data (API Commons ai-preferences, aligned with IETF AIPREF).
+
+      - id: data_license_published
+        label: Data license as data
+        facet: access_clarity
+        points: 1
+        rule: 'common[].type includes "DataLicense"'
+        description: >
+          0.28.0. The license on what the API returns, as data (API Commons data-license, SPDX where the page names one).
+
   # -------------------------------------------------------------------------
   # regulatory — CONDITIONAL. These checks award to the `regulatory` facet,
   # which only enters the composite for providers matched by industry_regulatory
@@ -2752,10 +2869,22 @@ artifacts:
         label: Security posture published
         facet: regulatory
         points: 6
-        rule: 'common[].type includes "Security" or "DomainSecurity"'
+        rule: 'common[].type includes "Security", "VulnerabilityDisclosure" or "SecurityTxt" (0.28: DomainSecurity, our own probe, no longer counts; its values are graded by reg_domain_security_posture from 0.41.0)'
         description: >
           A published security policy or domain-security posture. Regulated
           data demands a stated, verifiable security stance, not an assumed one.
+      - id: reg_domain_security_posture
+        label: Domain security posture
+        facet: regulatory
+        points: 6
+        rule: 'share of MEASURED domain-security signals that pass on the provider''s first registrable domain, from security/<slug>-domain-security.yml (method: probed, generated within 180 days): SPF; DMARC at p=quarantine or p=reject; a CAA record; HSTS on every reachable HTTPS host; DNSSEC validated (AD flag; DNSKEY presence alone is not read). A signal the record does not carry is left out of the share; N/A without a current probed record'
+        description: >
+          roadmap#1300. The pipeline probes every provider's domains, and until 0.41.0 nothing read the
+          answers. Regulators ask for the controls behind them -- anti-spoofing mail policy, certificate
+          issuance control, transport security, a signed zone -- so a regulated provider is graded on them.
+          Measured 2026-12-17 over 52,663 records: SPF 90%, DMARC enforced 54%, HSTS on every reachable host
+          51%, CAA 15%; DNSSEC counts only once a record carries the validated field (roadmap#1301), and TLS
+          version and certificate expiry are not graded (no spread; a moment in time).
       - id: reg_vulnerability_disclosure
         label: Vulnerability disclosure program
         facet: regulatory
@@ -2838,8 +2967,7 @@ artifacts:
         facet: regulatory
         points: 6
         regime: banking_open_finance
-        rule: 'conformance declares FAPI or FAPI 2.0, or auth artifacts document PAR,
-               private_key_jwt or mTLS-bound tokens'
+        rule: 'conformance declares FAPI or FAPI 2.0 (conforms: true), a served discovery document advertises PAR with sender-constrained tokens, or authentication/ affirms PAR, private_key_jwt, mTLS- or DPoP-bound tokens; mentions and bare pointer types do not count'
         description: >
           The security profile CDR, UK Open Banking and PSD2 actually mandate, beyond
           generic OAuth: the FAPI profile, pushed authorization requests, private_key_jwt
@@ -2850,8 +2978,7 @@ artifacts:
         facet: regulatory
         points: 7
         regime: [banking_open_finance, health, insurance, telecommunications, energy_utilities]
-        rule: 'a machine-readable consent surface — consent scopes, a FHIR Consent
-               resource, a CDR consent artifact, or a documented consent/authorization model'
+        rule: 'a machine-readable consent surface — a Consent/ConsentModel pointer, a conforms: true consent standard, consent or purpose scopes (plain OAuth scopes do not count), or a FHIR Consent resource in a contract'
         description: >
           A consent surface a machine can read. This is the structural gap the whole
           series found and the reason it is weighted where it is: in market after market
@@ -2880,7 +3007,7 @@ artifacts:
         facet: regulatory
         points: 6
         regime: health
-        rule: 'a .well-known/smart-configuration is served, or SMART scopes are published'
+        rule: a smart-configuration document is served (well-known/ or fhir/), or SMART scope strings (patient/, user/, system/) are published in scopes/; a mention in prose does not count
         description: >
           A served `.well-known/smart-configuration` with published SMART-on-FHIR
           scopes. The structural finding across all four healthcare markets: the
@@ -2914,7 +3041,7 @@ artifacts:
         facet: regulatory
         points: 5
         regime: [insurance, health, energy_utilities, telecommunications]
-        rule: 'a public, independently-issued certification is held and discoverable'
+        rule: 'a public, independently-issued certification is held and discoverable — an issuer distinct from the provider: a certification pointer on another host, an Attestations row naming an issuer for a recognised framework, or a conforms: true certification entry citing a URL off the provider''s domain'
         description: >
           A certification issued and published by somebody other than the provider.
           Canada runs the only public, tiered insurance API certification programme in
@@ -2933,8 +3060,7 @@ artifacts:
         facet: regulatory
         points: 6
         regime: telecommunications
-        rule: 'an x-camara-commonalities version, /camara/ paths, CIBA support, or
-               TM Forum Open API conformance'
+        rule: 'a conforms: true CAMARA, TM Forum Open API, GSMA Open Gateway or CIBA entry, or an OpenAPI that declares x-camara-commonalities'
         description: >
           Conformance to the network-API standards the sector actually built: CAMARA
           commonalities, the canonical API definitions, CIBA (the backchannel
@@ -3078,8 +3204,7 @@ artifacts:
         facet: regulatory
         points: 8
         regime: [banking_open_finance, energy_utilities, health]
-        rule: 'the mandated surface is evidenced by a resolvable endpoint, register entry
-               or conformant discovery document — not by a compliance page'
+        rule: 'a conforms: true entry for one of the matched regime''s standards, plus a contract whose servers resolve — not a compliance page'
         description: >
           THE LARGEST UNMEASURED EFFECT IN THE CATALOG, and the reason it lands in 0.6
           rather than waiting. Across 95 energy organizations scored on a deliberately
@@ -3166,6 +3291,61 @@ artifacts:
           being rarer than releases at 49.6%: it is the most template-prone
           signal in the set, frequently dropped in wholesale, and so says the
           least about the project that holds it.
+      # 0.32.0 -- THE PORTFOLIO SUB-GROUP (roadmap#1224-#1226, #1228, #1232). Read from the open-source
+      # portfolio artifact (open-source-portfolio skill), not the one product repo. EVERY check here is N/A
+      # without a current assessment (assessed within 90 days): ~41 providers on 2026-12-06, so a zero for
+      # "not assessed" would measure our backlog. Same open-source-delivery gate as the facet (#219).
+      # Points are provisional until a calibration cohort exists (#1228).
+      - id: os_install_verified_share
+        label: Install strings resolve
+        facet: open_source
+        points: 8
+        rule: 'share of checkable install strings on consumer repos that the registry they name confirms (verified / verified + NOT-FOUND), from the open-source portfolio artifact; source-git, source-only, github and n/a labels are not registry confirmations; N/A without a current assessment that states its NOT-FOUND count'
+        description: >
+          roadmap#1225. Agents take install strings literally. A README that names a package nobody
+          published, a module path that moved, or a name now held by another owner sends an agent
+          somewhere the provider never meant. README-labelled, source-only, api and agent-skill refs
+          cannot be checked and stay out of the denominator. Explain output gives counts only: an
+          unregistered name the provider tells people to install is a supply-chain finding and goes
+          to the provider privately. 0.40.0 (roadmap#1228): the names are withheld, so the artifact must
+          publish its per-repo NOT-FOUND count or the share has no denominator and cannot fail; without
+          that count the check is N/A, not 1.00.
+      - id: os_current_share
+        label: Consumer repos current
+        facet: open_source
+        points: 8
+        rule: 'current consumer repos / all consumer repos, from the open-source portfolio artifact; N/A without a current assessment'
+        description: >
+          roadmap#1226. An org full of stale, unarchived consumer repos is not neutral: a human skims
+          past them, an agent recommends them. Archiving is honest and costs nothing here; the explain
+          text names how many stale repos to archive or label deprecated.
+      - id: os_license_machine_readable
+        label: Licences machine-readable
+        facet: open_source
+        points: 6
+        rule: 'share of consumer repos with an SPDX-identifiable licence (none, other and NOASSERTION fail), from the open-source portfolio artifact; N/A without a current assessment'
+        description: >
+          roadmap#1232. An agent deciding whether it may install and depend on something has to read
+          the licence. Which licence is never judged (Elastic and BSL are valid choices), only whether
+          a machine can tell. Adding a LICENSE file is the cheapest score-moving fix in the facet.
+      - id: os_standalone_present
+        label: Usable without the platform
+        facet: open_source
+        points: 4
+        rule: 'at least one consumer repo is standalone, from the open-source portfolio artifact; N/A without a current assessment'
+        description: >
+          roadmap#1224. Something a consumer can run without buying the platform it came from.
+      - id: os_registry_release_agree
+        label: Registry matches release
+        facet: open_source
+        points: 6
+        rule: 'share of compared consumer-repo packages whose latest registry version equals the repo''s latest stable GitHub release (verify.py `version_drift: false`), from the open-source portfolio artifact; a pair whose major versions differ by more than one is a mismatched pairing and leaves the denominator; N/A without a current assessment carrying `version_drift_checked` and a compared package'
+        description: >
+          roadmap#1281. An agent installs what the registry serves and reads what the release notes describe;
+          when the two disagree it installs something other than what the docs say. Measured 2026-12-19 over
+          the 77 open-source-delivery providers: 613 packages compared in 71, 139 drift, 128 once pairs more
+          than one major apart are set aside. Scored as a SHARE per provider so one large portfolio (Gravitee's
+          64) cannot decide a cohort. Provisional points, like the rest of the portfolio sub-group (#1228).
 
   upsert:
     label: Create-or-Update Ergonomics
@@ -3217,7 +3397,7 @@ artifacts:
         label: The caller declares the key to match on
         facet: upsert
         points: 10
-        rule: 'a write operation accepts a caller-named natural key (idProperty, external_id, match_on, on_conflict, id_type) or an alternate-key path shape'
+        rule: 'a write operation accepts a caller-named key selector (idProperty, match_on, on_conflict, id_type) anywhere, an external id (external_id, externalId, external_key) as a path/query/header parameter, or an external id in the request body only when the operation is otherwise a create-or-update or says it matches, upserts, syncs, replaces or is keyed on it; or an alternate-key path shape whose operation names the key. An idempotency key is not a match key (0.29.0, roadmap#1170); a stored external id is not one either (0.38.0, roadmap#1276)'
         description: >
           9.8%. This is where identity resolution actually changes hands: the
           provider agrees to match on an identifier the caller already owns rather
@@ -3307,45 +3487,45 @@ artifacts:
 bands:
   - id: exemplar
     label: Exemplar
-    min: 66.5
-    range: 66.5+
-    share: 1.5%
+    min: 66.6
+    range: 66.6+
+    share: 2.5%
     description: >
       Reference-quality API operations across every facet — a rich contract, published
       governance, transparent operations, and machine-readable commercial terms. The
       top ~1% of the catalog, and the band no provider reaches by accident.
   - id: strong
     label: Strong
-    min: 54.3
-    range: 54.3 – 66.4
-    share: 4.3%
+    min: 54.4
+    range: 54.4 – 66.5
+    share: 5.8%
     description: >
       Solid contracts, transparent operations, and an easy start. Typically complete on
       four or five facets with one clear soft spot — most often governance or a missing
       commercial artifact.
   - id: developing
     label: Developing
-    min: 39.3
-    range: 39.3 – 54.2
-    share: 12.9%
+    min: 39.4
+    range: 39.4 – 54.3
+    share: 12.4%
     description: >
       Real signal across most facets with visible, nameable gaps. The contract exists
       but is thin on descriptions or examples, or the portal is good while governance
       and commercial terms are absent.
   - id: thin
     label: Thin
-    min: 26.2
-    range: 26.2 – 39.2
-    share: 16.3%
+    min: 26.4
+    range: 26.4 – 39.3
+    share: 13.6%
     description: >
       Limited machine-readable signal and partial portal coverage. Usually a provider
       with documentation a human can read but little a machine or agent can consume
       without scraping.
   - id: emerging
     label: Emerging
-    min: 11.0
-    range: 11 – 26.1
-    share: 23.2%
+    min: 11.2
+    range: 11.2 – 26.3
+    share: 25.5%
     description: >
       More than an index entry, but the surface is still mostly links rather than
       artifacts. These providers have started publishing — a portal, a few common
@@ -3354,8 +3534,8 @@ bands:
   - id: minimal
     label: Minimal
     min: 0
-    range: 0 – 10.9
-    share: 41.9%
+    range: 0 – 11.1
+    share: 40.1%
     description: >
       Index entry only; little beyond a description and a link. Nothing here is
       machine-readable enough for an agent to act on without a human first reading
@@ -3583,6 +3763,27 @@ accountability:
     - {id: declared, label: Declared, note: something published, with no ownership or process behind it}
     - {id: undeclared, label: Undeclared, note: building or teaching with no findable posture}
 
+write_classification:
+  lookup_posts:
+    path_segments: [search, query, lookup, lookups, bulk-lookup, bulk_lookup, batch-get, batchget, batch_get]
+    read_verbs: [lookup, search, query, retrieve, fetch, get, list, find, parse, read]
+    batch_prefixes: [bulk, batch, multi, mass]
+    bulk_suffix: '[-_/]?(bulk|batch)$'
+    write_words: [create, update, upsert, insert, add, set, save, delete, remove, send, submit, import,
+                  write, upload, register, cancel, or, new, store, publish, assign, move, copy, start, run,
+                  execute, trigger, replace, modify, edit, change, generate, issue, refund, charge, pay,
+                  book, order, purchase, ingest, sync, enqueue, schedule, mark, apply, attach, link, unlink,
+                  enable, disable, archive, restore, reset, invite, approve, reject, close, lock, unlock]
+    summary_lead_writes: [create, add, update, upsert, insert, delete, remove, submit, send, import, save,
+                          set, register, cancel, execute, run, start, trigger, upload, generate]
+    # 0.36.0 (roadmap#1288) -- a POST the CONTRACT declares a read is a read, ahead of every guess
+    # above (a summary leading with "create" included). Read from the operation object only, never a
+    # schema property. A string "true" does not count. engine/write_vocab.py declares_read().
+    declared_read_markers:
+      read_only_flags: [x-read-only, x-readonly, x-readOnly]
+      side_effect_none: [x-side-effect]
+      read_only_hint_in: [x-mcp, x-annotations]
+
 agent_readiness:
   schema_version: '0.2'
   standalone: true          # not part of the composite; own score + own band
@@ -3702,10 +3903,11 @@ agent_readiness:
       graded: true
       credit:
         bound: 1.00
+        open: 1.00
         served: 0.90
         negotiable: 0.75
         bearer: 0.35
-      signal: 'a served openid-configuration/oauth-authorization-server carrying `issuer` (served), else the securitySchemes class in the provider OpenAPIs — bound (mutualTLS, DPoP, Signature) > negotiable (oauth2 authorizationCode/clientCredentials, openIdConnect) > bearer (http bearer, apiKey)'
+      signal: 'a served openid-configuration/oauth-authorization-server carrying `issuer` (served), else the securitySchemes class in the provider OpenAPIs — bound (mutualTLS, DPoP, Signature) > negotiable (oauth2 authorizationCode/clientCredentials, openIdConnect) > bearer (http bearer, apiKey); (0.31.0) open when no spec declares a scheme and the authentication artifact declares every scheme `type: none` — no credentials are needed, so nothing is left for an agent to obtain'
       description: >
         Can an agent authenticate in a way that is bound to it, or only bear a
         secret? Graded in 0.12.2 (roadmap#97): this credited presence and stopped,
@@ -3831,8 +4033,9 @@ agent_readiness:
       points: 7
       graded: true
       credit: {verified: 1.0, partial: 0.5, documented: 0.25}
-      signal: 'share of operations carrying request/response examples; else an
-               Examples / Code Samples link'
+      signal: 'share of operations carrying an example/examples KEY on a request or response media type, a
+               parameter, or the schema it references (one level of local $ref, components/examples included;
+               0.29.0, roadmap#1166); else an Examples / Code Samples link'
       description: >
         Meaningful examples are published. Examples are the cheapest way an agent
         learns a payload shape before it ever makes a call. Graded in 0.6 because as
@@ -3855,8 +4058,11 @@ agent_readiness:
     - id: event_surface_described
       label: Typed Event Surface
       points: 6
-      signal: 'AsyncAPI document, OR webhooks/callbacks objects in the as-published
-               OpenAPI, OR common[].type includes Webhooks'
+      graded: true
+      credit: {verified: 1.0, documented: 0.25}
+      provenance: events
+      signal: 'verified: an AsyncAPI document, OR webhooks/callbacks objects in the as-published
+               OpenAPI; documented (0.29.0, roadmap#1167): only a Webhooks docs link'
       description: >
         Event and webhook surfaces are described by a contract, so an agent that
         must react to state changes has a typed surface rather than example payloads.
@@ -3873,7 +4079,20 @@ agent_readiness:
       label: Agent Skills
       points: 5
       provenance: skills
-      signal: 'skills artifact present, graded by who authored it'
+      graded: true
+      credit: {verified: 1.0, partial: 0.6, documented: 0.4, platform: 0.25}
+      # 0.35.0 -- GRADED BY SHAPE, like mcp_server. The 2026-12-10 Agent Skills market sweep
+      # (research/agent-skills) read every SKILL.md the provider publishes -- in the catalog, at
+      # /.well-known/agent-skills/index.json on their own hosts, and in their own GitHub org -- and
+      # snapshotted one grade per provider in _data/agent-skills-shape.json:
+      #   verified  1.0   their own skills: >=90% pass every required spec check (frontmatter, name,
+      #                   description, links resolve, no secrets) and >=50% say WHEN to use the skill
+      #   partial   0.6   their own skills that miss either bar
+      #   documented 0.4  a skills artifact the catalog holds that the sweep did not read
+      #   platform  0.25  only skills a docs platform or shared template serves for them (ReadMe
+      #                   generates one identical skill for 131 providers' docs sites)
+      # The provenance multiplier still applies on top: a derived (API Evangelist-authored) set earns nothing.
+      signal: '(0.35.0) graded from the Agent Skills sweep snapshot: verified = own skills passing the spec checks and saying when to use them; partial = own skills that do not; platform = only platform/template-served skills; documented = a catalog skills artifact the sweep did not read'
       description: >
         Packaged operating instructions an agent should follow when using the API,
         rather than leaving usage to be inferred from the spec. PROVENANCE-GRADED
@@ -3883,7 +4102,7 @@ agent_readiness:
     - id: well_known_catalog
       label: Well-Known Catalog
       points: 4
-      signal: 'common[].type includes WellKnown, APICatalog, or api-catalog'
+      signal: 'a served RFC 9727 api-catalog, an AAuth resource document, or (0.28.1) a served AI Catalog (/.well-known/ai-catalog.json with an entries list) or MCP Server Card (/.well-known/mcp/server-card.json), or (0.31.0) an APIs.json at /.well-known/apis.json on a host that does not answer every path, whose saved body carries an apis list; a WellKnown/APICatalog pointer counts only for a never-probed provider'
       description: >
         A /.well-known/api-catalog (RFC 9727) linkset — the canonical machine
         entrypoint an agent hits first to discover the provider's APIs and MCP
@@ -3891,7 +4110,9 @@ agent_readiness:
     - id: consent_identity
       label: Consent & Bot Identity
       points: 3
-      signal: 'common[].type includes AIPREF, ContentSignal, WebBotAuth, or HTTPMessageSignatures'
+      graded: true
+      credit: {deployed: 1.0, signal: 0.5}
+      signal: '(0.28.1) deployed = a served Web Bot Auth key directory at /.well-known/http-message-signatures-directory with a key set; signal = a Content-Signal or Content-Usage line in the provider website''s robots.txt (the dated per-provider agent-docs probe, else the census); an apis.yml type claim alone earns nothing'
       description: >
         Forward-looking signals for machine-readable AI usage preferences (AIPREF,
         Content-Signals) and cryptographically identified agent traffic (Web Bot
@@ -3996,7 +4217,10 @@ agent_readiness:
     - id: dynamic_client_registration
       label: Registration Without a Human
       points: 6
-      signal: 'a `registration_endpoint` in the served RFC 8414 / OIDC discovery document'
+      graded: true
+      credit:
+        documented: 0.50
+      signal: 'a `registration_endpoint` in the served RFC 8414 / OIDC discovery document (full credit), else (0.32) a credential-issuing POST (api-keys, keys, credentials, register, signup; never login/token/session) declaring `security: []` in the provider''s own OpenAPI (documented)'
       description: >
         RFC 7591. Section 10.9.3 — if every new agent needs a developer to fill in a
         portal form and paste a key, the provider has no agent onboarding path
@@ -4019,7 +4243,7 @@ agent_readiness:
       credit:
         self: 1.00
         platform: 0.25
-      signal: 'a parsing /.well-known/ucp.json or acp.json declaring a version and at least one service, OR (0.27) a live x402 payment challenge from _data/x402-adoption.json — `self` when its endpoints are on the provider''s own domain, `platform` when they are on a vendor''s'
+      signal: 'a parsing /.well-known/ucp (the IANA-registered path, probed first) or ucp.json / acp.json declaring a version and at least one service, OR (0.27) a live x402 payment challenge from _data/x402-adoption.json, OR (0.32) a live x402 or Machine Payments Protocol (`WWW-Authenticate: Payment`) challenge in the newest weekly engine/probe-payment-challenges.py run (paid operations the provider''s own OpenAPI declares, negative control, nothing paid) — `self` when its endpoints are on the provider''s own domain, `platform` when they are on a vendor''s'
       description: >
         197 providers hold a real, parsing `/.well-known/ucp.json` and every one scored
         zero before this: `well_known_catalog` credits only api-catalog, security.txt
@@ -4058,7 +4282,7 @@ agent_readiness:
       credit:
         paginated: 1.0
         partial: 0.5
-      signal: 'share of collection GETs (an array, or one wrapped in data/items/results ...) that declare a page/limit/offset/cursor parameter, a Link header or a next/cursor field; na with no collection GETs'
+      signal: 'share of collection GETs (an array, or one wrapped in data/items/results ..., read through allOf parts from 0.31.0) that declare a page/limit/offset/cursor parameter, a Link header or a next/cursor field; na with no collection GETs'
       description: >
         0.25.0 (roadmap#982). An agent that cannot page a collection either truncates silently or pulls
         everything. Paginated at 90% of collection GETs, partial at 50%. Measured on a 1,000-provider
@@ -4104,6 +4328,177 @@ agent_readiness:
         tools safely and cheaply: annotated hazards, described parameters, and a tool list that fits in a
         context window. Not applicable without a live capture, or for a platform-authored server whose tool
         shape is not the provider's design (mcp_server already discounts those).
+    - id: onboarding_descriptor
+      label: Onboarding Descriptor Published
+      points: 3
+      signal: 'the provider page carries onboarding_descriptor.published (an APIOnboarding pointer, provider- or API-level, or a saved /.well-known/api-onboarding body with an `aod` key, build.py _onboarding_descriptor_meta)'
+      description: >
+        0.28.0 (roadmap#987). How an agent gets in without a person: an API Onboarding Descriptor names
+        the signup, registration mechanisms, credential bootstrap and first call. `console_or_sandbox`
+        and `sign_up_present` measure the human path; dynamic_client_registration measures one mechanism;
+        this measures whether the whole path is declared. Absence scores false, not na: every provider
+        with an API can publish one, and apis.io drafts it for them (generate_artifact api-onboarding).
+        KYA acceptance (the descriptor's verification[]) is deliberately not credited until roadmap#989
+        observes third-party adoption. APPENDED, after mcp_tool_quality; not drawn in the glyph.
+    - id: dns_aid_index
+      label: DNS-AID Agent Index
+      points: 2
+      signal: '(0.28.1) an SVCB record at _index._agents.<domain> (draft-mozleywilliams-dnsop-dnsaid) on the provider''s registrable domain, with a wildcard negative control at the same depth; read from the dated per-provider domain-security record, else the latest engine census. ADDITIVE ONLY: absence is na, never false'
+      description: >
+        roadmap#1161. DNS-AID publishes an organization's agent index in DNS, where an agent can find it before
+        it has fetched a single page. 247 of 36,472 provider domains published one on 2026-11-15 -- far more
+        than its individual-draft status suggested. Scored as a small additive discovery signal: a publisher
+        gains, nobody else is rescaled down by a dimension that did not exist yesterday.
+    - id: markdown_negotiation
+      label: Markdown Content Negotiation
+      points: 1
+      signal: '(0.28.1) GET <docs> with Accept: text/markdown answers 200 with a markdown content type and a body that differs from the HTML, while a nonexistent-path control does not; read from the dated per-provider agent-docs record, else the latest census. ADDITIVE ONLY: absence is na'
+      description: >
+        roadmap#1163. The rubric's 0.6 note cited Cloudflare's 3.9% markdown-negotiation baseline and never
+        measured it. Docs platforms now ship it as a toggle, and it is how an agent reads documentation without
+        parsing a page built for a person. Additive only.
+    - id: unattended_agent_grants
+      label: Unattended Agent Grants
+      points: 2
+      graded: true
+      credit:
+        served: 1.00
+        documented: 0.50
+      signal: '(0.30.0) the discovery document that protects the API (roadmap#1187 selection) advertises a device_authorization_endpoint (RFC 8628), a backchannel_authentication_endpoint (CIBA), the token-exchange grant (RFC 8693) or the ID-JAG grant profile / token type (served); else an OpenAPI oauth2 deviceAuthorization flow (documented). ADDITIVE ONLY: absence is na'
+      description: >
+        roadmap#1188. How does an agent get a token for its person when the person is not at the keyboard?
+        delegated_identity asks whether a token can be scoped to the human at all, through authorization_code,
+        and cannot tell an API whose agent must open a browser from one that offers a device handoff, a
+        backchannel push to the person's phone, or an exchange of a token it already holds. Those are the
+        unattended half of draft-klrc-aiagent-auth-00 s10.3. About 200 providers serve one (census
+        2026-11-25: device grant 141, token exchange 52, ID-JAG 16, CIBA 9), so it is scored as a small additive
+        frontier signal: a publisher gains, and nobody is rescaled down by a dimension that did not exist
+        yesterday. Same fields, same document as delegated_identity: no new probe. APPENDED; not drawn in the
+        glyph.
+    - id: oss_agent_tooling
+      label: Open-Source Agent Tooling
+      points: 2
+      signal: '(0.32.0) the open-source portfolio artifact holds a consumer repo at agent_ready 3 that ships an agent skill (installed from the repo itself; a NOT-FOUND ref never counts), or is a CLI, operator or IaC repo with an install string the registry it names confirms; MCP-server installs excluded (the MCP layer reads those). ADDITIVE ONLY: absence, and an assessed provider without such a repo, is na'
+      description: >
+        roadmap#1227. The agent readiness layer reads what a provider HOSTS. Much agent tooling ships as
+        open source instead: Gravitee's operator and Terraform providers, Zuplo's agent skills, CLIs with
+        machine output. It applies to closed platforms too (Postman, Speakeasy), which the open_source
+        facet's delivery gate keeps out. Additive: assessed providers must never lose points for having
+        been assessed. APPENDED at glyph slot 27.
+    - id: cli
+      label: Agent-Drivable CLI
+      points: 8
+      graded: true
+      unprobed: na
+      credit:
+        full: 1.0
+        three_quarters: 0.75
+        half: 0.5
+        quarter: 0.25
+      signal: '(0.33.0) graded from all/<slug>/cli/*.yml (method not none/derived), structured v2 fields first (install_verified, auth.non_interactive/env_vars, output_formats/json_flag, agent.mcp_mode/skills/agent_docs), text matching where a field is absent; five sub-checks rounded to the nearest quarter, floor quarter for a CLI known to exist (incl. an apis.yml CLI pointer alone); a method:none capture is false; no capture and no pointer is na. The open-source portfolio is not read (oss_agent_tooling credits it)'
+      subchecks:
+        - id: installable
+          points: 2
+          rule: 'a verified install_verified entry, or an install entry/command for a package manager (brew, npm, pip/pipx, cargo, go, scoop, winget, apt, choco, gem, docker, nuget)'
+        - id: headless_auth
+          points: 2
+          rule: 'auth.non_interactive true or auth.env_vars; else a token/key env var (FOO_API_KEY) or an --api-key/--token flag in the capture'
+        - id: json_output
+          points: 2
+          rule: 'output_formats includes json or a json_flag; else --json, -o json, --output/--format json in the capture'
+        - id: surface
+          points: 1
+          rule: '>= 5 documented commands or command groups'
+        - id: agent_mode
+          points: 1
+          rule: 'agent.mcp_mode, agent.skills or agent.agent_docs; else an MCP mode, agent skills, or a CLI stated as designed for agents'
+      description: >
+        0.33.0. An agent with a shell drives a CLI the way an MCP client drives a server, and for many
+        providers the CLI is the better-tested surface. Weighted 8: below mcp_server (12), because a CLI
+        needs a sandboxed shell and a local install where MCP is a protocol an agent speaks natively; above
+        agent_skills (5), because a CLI executes where a skill only instructs. No provenance discount: the
+        cli/ capture records the provider's own tool. Absent a capture the dimension is n/a -- cli/ exists
+        for ~3,500 of ~27,900 repos and an unprobed zero is not a finding. APPENDED at slot 28, after
+        oss_agent_tooling; not drawn in the glyph.
+    - id: oss_license_coverage
+      label: Agent-Facing Licence Coverage
+      points: 2
+      graded: true
+      credit:
+        full: 1.00
+        most: 0.50
+      signal: '(0.41.0) share of the consumer repos an agent installs (sdk-client, cli-tool, agent-skill, ai-agent-tooling, github-action, terraform-provider) whose licence is SPDX-identifiable, from the current open-source portfolio artifact: every one -> full; three quarters or more -> most. ADDITIVE ONLY: below three quarters, no agent-facing repo, or no current assessment is na'
+      description: >
+        roadmap#1280. An agent cannot tell whether it may use an SDK, a CLI or a skill whose repository
+        carries no licence it can read. os_license_machine_readable already asks this inside the open-source
+        facet, which applies only to providers whose product is open source; 311 of the 347 assessed providers
+        with agent-facing repos are not. Measured 2026-12-17: median share 0.82, 238 below 1.0. Additive so
+        that being assessed never costs a provider points. APPENDED at slot 29; not drawn in the glyph.
+    - id: usage_api
+      label: Usage API
+      points: 2
+      signal: '(0.41.0) an OpenAPI the provider published (not one API Evangelist authored) has a GET on a top-level or account-scoped usage, credits, quota or consumption path (/usage, /v1/credits, /account/usage, /organizations/{id}/usage ...); /balance is excluded (a bank''s or a payment platform''s product). ADDITIVE ONLY: absence is na'
+      description: >
+        roadmap#1240. An agent spending on a provider's API, and the gateway metering it, need to read what
+        has been consumed from the provider itself rather than estimate it. Measured 2026-12-17: 658 providers'
+        specs carry such a path. Additive. APPENDED at slot 30; not drawn in the glyph.
+    - id: mcp_registry_listing
+      label: MCP Registry Listing
+      points: 2
+      graded: true
+      credit:
+        hosted: 1.00
+        listed: 0.50
+      signal: '(0.42.0) the official MCP Registry holds an active entry under the provider''s OWN namespace -- reverse-DNS on its website domain, or io.github.<owner> on one of its GitHubOrganization pointers; the registry verifies both at publish. hosted: that entry''s remotes include the provider''s own MCP endpoint; listed: first-party entry only. Read from engine/mcp-registry/mcp-registry-<date>.jsonl (weekly), 21-day max age. ADDITIVE ONLY: not listed, or listed only under another namespace, is na'
+      description: >
+        roadmap#1279. An agent host that installs servers from the registry finds a provider there or not at
+        all, and a namespace the registry verified is the only listing an agent can trust is the provider's.
+        Measured 2026-12-17 over 7,892 providers with an MCP server: 4,331 first-party (3,375 pointing at their
+        own endpoint), 841 only under another namespace, 2,720 not listed. Additive. APPENDED at slot 31; not
+        drawn in the glyph.
+    - id: model_metadata
+      label: Model Metadata
+      points: 2
+      graded: true
+      credit:
+        full: 1.00
+        partial: 0.50
+      signal: '(0.42.0) an AI provider''s own OpenAPI (not one API Evangelist authored) has GET /models or /v{n}/models whose 2xx response schema names a context window AND a price (full) or one of them (partial), property names followed through local $refs and composition. AI provider = ai_surface? tags, or the same contract serves an inference path (/chat/completions, /completions, /embeddings, /messages, /responses, :generateContent). ADDITIVE ONLY: a bare model list, or none, is na'
+      description: >
+        roadmap#1241. AI gateways route by model and meter tokens and dollars, and can do that only from
+        metadata the provider publishes. Measured 2026-12-17: 335 providers' own specs list models; 47 name
+        context window and price, 53 one of them. Conditional on an AI surface because /models elsewhere means
+        3D or data models. Additive. APPENDED at slot 32; not drawn in the glyph.
+    - id: per_operation_cost_declared
+      label: Per-Operation Cost
+      points: 2
+      graded: true
+      credit:
+        full: 1.00
+        partial: 0.50
+      signal: '(0.43.0) the provider''s own OpenAPI (not one API Evangelist authored) carries a cost, price, credit, quota or x402 payment extension WITH A VALUE (a number, a numeric string or a structure holding one) on at least half its operations (full), or, failing that, declares a per-call charge response header (X-Credits-Charged, X-Request-Cost) on at least half (partial). ADDITIVE ONLY: anything else is na'
+      description: >
+        roadmap#1238. An AI gateway meters tokens and dollars per call and can only do that from cost the
+        contract publishes; a price on a web page has to be re-keyed by hand. Measured 2026-12-18 over the
+        13,063 providers with a first-party OpenAPI: 636 carry a per-operation cost extension (480 of them
+        x402 offers), 204 a charge header. Static prices are all-or-nothing -- the median adopter prices 99% of
+        its operations -- so the half-of-operations bar rarely binds. Mirrors the reader in
+        engine/build-gateway-profiles.py. Additive. APPENDED at slot 33.
+    - id: ratelimit_headers_declared
+      label: Standard Rate-Limit Headers
+      points: 2
+      graded: true
+      credit:
+        full: 1.00
+        partial: 0.50
+      signal: '(0.43.0) the provider''s own OpenAPI (not one API Evangelist authored) declares the IETF RateLimit or RateLimit-Policy response header on at least one operation (full), or, failing that, the earlier draft''s RateLimit-Limit / RateLimit-Remaining / RateLimit-Reset (partial). Vendor X-RateLimit-* does not earn it. ADDITIVE ONLY: anything else is na'
+      description: >
+        roadmap#1239. A gateway or agent can only pace itself from limits it can parse without per-vendor rules,
+        which is what the IETF RateLimit fields standardise; X-RateLimit-* needs a parser per vendor and is
+        already credited for existing at all by rate_limit_signal. Measured 2026-12-18 over the 13,063 providers
+        with a first-party OpenAPI: 329 declare RateLimit / RateLimit-Policy (2.5%), 181 only the earlier draft
+        names (1.4%), 602 vendor X-RateLimit-* (4.6%). Response headers are read with local response $refs
+        resolved. Mirrors the reader in engine/build-gateway-profiles.py (IETF_RL). Additive. APPENDED at slot 34.
   # Cut points calibrated against the real distribution (re-cut 2026-07-28,
   # 25,573 providers) — re-derive with band_distribution.rb after any change to
   # dimensions or points. The spread is deliberately bimodal: a large floor at
