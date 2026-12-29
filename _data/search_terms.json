@@ -19472,6 +19472,839 @@
         "api": 49990,
         "mcp": 534
       }
+    },
+    {
+      "week_starting": "2026-12-21",
+      "week_ending": "2026-12-27",
+      "fetched_at": "2026-12-28T15:33:58Z",
+      "days_found": 7,
+      "days_expected": 7,
+      "total_searches": 19820,
+      "unique_terms": 2692,
+      "unmet_terms": 1038,
+      "top_queries": [
+        {
+          "q": "OpenAPI",
+          "n": 24
+        },
+        {
+          "q": "test",
+          "n": 21
+        },
+        {
+          "q": "governance",
+          "n": 20
+        },
+        {
+          "q": "Metadata",
+          "n": 17
+        },
+        {
+          "q": "data",
+          "n": 16
+        },
+        {
+          "q": "graphql",
+          "n": 16
+        },
+        {
+          "q": "ai",
+          "n": 15
+        },
+        {
+          "q": "Design Principles",
+          "n": 15
+        },
+        {
+          "q": "Financial Services",
+          "n": 15
+        },
+        {
+          "q": "Getting Started",
+          "n": 15
+        },
+        {
+          "q": "Agents",
+          "n": 14
+        },
+        {
+          "q": "API Governance",
+          "n": 14
+        },
+        {
+          "q": "DELETE",
+          "n": 14
+        },
+        {
+          "q": "POST",
+          "n": 13
+        },
+        {
+          "q": "Visualization",
+          "n": 13
+        },
+        {
+          "q": "2xx",
+          "n": 12
+        },
+        {
+          "q": "AI Agents",
+          "n": 12
+        },
+        {
+          "q": "API Evangelist",
+          "n": 12
+        },
+        {
+          "q": "Data Visualization",
+          "n": 12
+        },
+        {
+          "q": "DevOps",
+          "n": 12
+        },
+        {
+          "q": "JSOn Schema",
+          "n": 12
+        },
+        {
+          "q": "Producers",
+          "n": 12
+        },
+        {
+          "q": "Analytics",
+          "n": 11
+        },
+        {
+          "q": "Art",
+          "n": 11
+        },
+        {
+          "q": "Cloud",
+          "n": 11
+        },
+        {
+          "q": "Evangelism",
+          "n": 11
+        },
+        {
+          "q": "Legal",
+          "n": 11
+        },
+        {
+          "q": "Rate Limiting",
+          "n": 11
+        },
+        {
+          "q": "Security",
+          "n": 11
+        },
+        {
+          "q": "Testing",
+          "n": 11
+        },
+        {
+          "q": "Visualizations",
+          "n": 11
+        },
+        {
+          "q": "WCAG",
+          "n": 11
+        },
+        {
+          "q": "4xx",
+          "n": 10
+        },
+        {
+          "q": "APIs.json",
+          "n": 10
+        },
+        {
+          "q": "Business Intelligence",
+          "n": 10
+        },
+        {
+          "q": "CI/CD",
+          "n": 10
+        },
+        {
+          "q": "Components",
+          "n": 10
+        },
+        {
+          "q": "OAuth",
+          "n": 10
+        },
+        {
+          "q": "Parameters",
+          "n": 10
+        },
+        {
+          "q": "Platform",
+          "n": 10
+        },
+        {
+          "q": "Properties",
+          "n": 10
+        },
+        {
+          "q": "Review",
+          "n": 10
+        },
+        {
+          "q": "Specifications",
+          "n": 10
+        },
+        {
+          "q": "Adoption",
+          "n": 9
+        },
+        {
+          "q": "APIs",
+          "n": 9
+        },
+        {
+          "q": "Authentication",
+          "n": 9
+        },
+        {
+          "q": "Default",
+          "n": 9
+        },
+        {
+          "q": "Design",
+          "n": 9
+        },
+        {
+          "q": "Documentation",
+          "n": 9
+        },
+        {
+          "q": "Kubernetes",
+          "n": 9
+        },
+        {
+          "q": "Management",
+          "n": 9
+        },
+        {
+          "q": "refund",
+          "n": 9
+        },
+        {
+          "q": "Rules",
+          "n": 9
+        },
+        {
+          "q": "Specification",
+          "n": 9
+        },
+        {
+          "q": "Vision",
+          "n": 9
+        },
+        {
+          "q": "Visuals",
+          "n": 9
+        },
+        {
+          "q": "Access Management",
+          "n": 8
+        },
+        {
+          "q": "Bots",
+          "n": 8
+        },
+        {
+          "q": "Discord",
+          "n": 8
+        },
+        {
+          "q": "Evangelist",
+          "n": 8
+        },
+        {
+          "q": "Family",
+          "n": 8
+        },
+        {
+          "q": "GET",
+          "n": 8
+        },
+        {
+          "q": "iPaaS",
+          "n": 8
+        },
+        {
+          "q": "LLM",
+          "n": 8
+        },
+        {
+          "q": "Open",
+          "n": 8
+        },
+        {
+          "q": "Secrets",
+          "n": 8
+        },
+        {
+          "q": "Types",
+          "n": 8
+        },
+        {
+          "q": "CDI",
+          "n": 7
+        },
+        {
+          "q": "Commercial",
+          "n": 7
+        },
+        {
+          "q": "Enterprise Software",
+          "n": 7
+        },
+        {
+          "q": "Facebook",
+          "n": 7
+        },
+        {
+          "q": "Financial",
+          "n": 7
+        },
+        {
+          "q": "Financial Data",
+          "n": 7
+        },
+        {
+          "q": "Github",
+          "n": 7
+        },
+        {
+          "q": "gRPC",
+          "n": 7
+        },
+        {
+          "q": "HR",
+          "n": 7
+        },
+        {
+          "q": "Investment Analytics",
+          "n": 7
+        },
+        {
+          "q": "News Services",
+          "n": 7
+        },
+        {
+          "q": "Payments",
+          "n": 7
+        },
+        {
+          "q": "Portal",
+          "n": 7
+        },
+        {
+          "q": "Responses",
+          "n": 7
+        },
+        {
+          "q": "Twilio",
+          "n": 7
+        },
+        {
+          "q": "Workflows",
+          "n": 7
+        },
+        {
+          "q": "101",
+          "n": 6
+        },
+        {
+          "q": "Access",
+          "n": 6
+        },
+        {
+          "q": "ACID",
+          "n": 6
+        },
+        {
+          "q": "AI Automation",
+          "n": 6
+        },
+        {
+          "q": "API",
+          "n": 6
+        },
+        {
+          "q": "API Commons",
+          "n": 6
+        },
+        {
+          "q": "API Discovery",
+          "n": 6
+        },
+        {
+          "q": "API Reference",
+          "n": 6
+        },
+        {
+          "q": "API Sprawl",
+          "n": 6
+        },
+        {
+          "q": "Applications",
+          "n": 6
+        },
+        {
+          "q": "Artificial Intelligence",
+          "n": 6
+        },
+        {
+          "q": "Bruno",
+          "n": 6
+        },
+        {
+          "q": "Business",
+          "n": 6
+        },
+        {
+          "q": "Cards",
+          "n": 6
+        },
+        {
+          "q": "Charting",
+          "n": 6
+        },
+        {
+          "q": "Cloud Computing",
+          "n": 6
+        },
+        {
+          "q": "Collections",
+          "n": 6
+        }
+      ],
+      "zero_result_queries": [
+        {
+          "q": "blockaid-hedera-api",
+          "n": 5
+        },
+        {
+          "q": "doppel-protected-assets-api",
+          "n": 4
+        },
+        {
+          "q": "dosespot-refills-api",
+          "n": 4
+        },
+        {
+          "q": "fluidstack-invitations-api",
+          "n": 4
+        },
+        {
+          "q": "thomson-reuters-account-api",
+          "n": 4
+        },
+        {
+          "q": "zindex-ai-published-diagrams-api",
+          "n": 4
+        },
+        {
+          "q": "climatiq-estimate-api",
+          "n": 3
+        },
+        {
+          "q": "copart",
+          "n": 3
+        },
+        {
+          "q": "getting started",
+          "n": 3
+        },
+        {
+          "q": "happyornot-token-introspection-api",
+          "n": 3
+        },
+        {
+          "q": "hergert synthora",
+          "n": 3
+        },
+        {
+          "q": "jack-henry-deposit-accounts-api",
+          "n": 3
+        },
+        {
+          "q": "jfrog-integrations-api",
+          "n": 3
+        },
+        {
+          "q": "jsonplaceholder-users-api",
+          "n": 3
+        },
+        {
+          "q": "university-of-florida-search-api",
+          "n": 3
+        },
+        {
+          "q": "vehicle-databases-plate-decode-api",
+          "n": 3
+        },
+        {
+          "q": "velarion-ai-data-license-api",
+          "n": 3
+        },
+        {
+          "q": "veterical-com-webhook-subscriptions-api",
+          "n": 3
+        },
+        {
+          "q": "vextorium-com-doi-api",
+          "n": 3
+        },
+        {
+          "q": "vicevox-engagement-api",
+          "n": 3
+        },
+        {
+          "q": "vitrus-dev-analytics-api",
+          "n": 3
+        },
+        {
+          "q": "voicelabs-now-voice-cloning-api",
+          "n": 3
+        },
+        {
+          "q": "wallstreet-wiki-verify-api",
+          "n": 3
+        },
+        {
+          "q": "wavehouse-cloud-projects-api",
+          "n": 3
+        },
+        {
+          "q": "wealthnow-io-execution-api",
+          "n": 3
+        },
+        {
+          "q": "weight-forecast-com-health-api",
+          "n": 3
+        },
+        {
+          "q": "weight-forecast-com-mcp-api",
+          "n": 3
+        },
+        {
+          "q": "whippy-llms-api",
+          "n": 3
+        },
+        {
+          "q": "wievielkostetmeinumzug-de-widget-api",
+          "n": 3
+        },
+        {
+          "q": "x402tools-xyz-qr-code-generator-api",
+          "n": 3
+        },
+        {
+          "q": "xonark-com-well-known-api",
+          "n": 3
+        },
+        {
+          "q": "xzar-si-tasks-api",
+          "n": 3
+        },
+        {
+          "q": "zerodust-xyz-health-api",
+          "n": 3
+        },
+        {
+          "q": "zigpoll-com-account-api",
+          "n": 3
+        },
+        {
+          "q": "99-minutos-super-geocoding-api",
+          "n": 2
+        },
+        {
+          "q": "agentgate-api",
+          "n": 2
+        },
+        {
+          "q": "ainumbers-co-ccd2-api",
+          "n": 2
+        },
+        {
+          "q": "altdatamcp-com-google-play-api",
+          "n": 2
+        },
+        {
+          "q": "Amplitude",
+          "n": 2
+        },
+        {
+          "q": "ascap",
+          "n": 2
+        },
+        {
+          "q": "customer-io-alias-api",
+          "n": 2
+        },
+        {
+          "q": "Data Visualization crypt",
+          "n": 2
+        },
+        {
+          "q": "elation-health-vaccines-api",
+          "n": 2
+        },
+        {
+          "q": "Endangered Species",
+          "n": 2
+        },
+        {
+          "q": "FindLOcal",
+          "n": 2
+        },
+        {
+          "q": "FindLocal.community",
+          "n": 2
+        },
+        {
+          "q": "fourthline-authentication-api",
+          "n": 2
+        },
+        {
+          "q": "gp-connect-patient-api",
+          "n": 2
+        },
+        {
+          "q": "helloasso-customfieldsanswer-api",
+          "n": 2
+        },
+        {
+          "q": "hlaverify-com-match-api",
+          "n": 2
+        },
+        {
+          "q": "jina-ai-reader-api",
+          "n": 2
+        },
+        {
+          "q": "juniper-orgs-sitegroups-api",
+          "n": 2
+        },
+        {
+          "q": "juniper-self-mfa-api",
+          "n": 2
+        },
+        {
+          "q": "juniper-sites-services-api",
+          "n": 2
+        },
+        {
+          "q": "nuxgame",
+          "n": 2
+        },
+        {
+          "q": "parcelsapp",
+          "n": 2
+        },
+        {
+          "q": "San Diego Gas and Electric Company",
+          "n": 2
+        },
+        {
+          "q": "searchapi-account-analytics-api",
+          "n": 2
+        },
+        {
+          "q": "talkwalker-streaming-api-collector-api-api",
+          "n": 2
+        },
+        {
+          "q": "test",
+          "n": 2
+        },
+        {
+          "q": "ThreatMetrix",
+          "n": 2
+        },
+        {
+          "q": "timeular-members-api",
+          "n": 2
+        },
+        {
+          "q": "Toshiba X500",
+          "n": 2
+        },
+        {
+          "q": "trustverum-com-spaces-api",
+          "n": 2
+        },
+        {
+          "q": "trustycap-com-developer-console-api",
+          "n": 2
+        },
+        {
+          "q": "tryhamster-com-api",
+          "n": 2
+        },
+        {
+          "q": "typesense-operations-api",
+          "n": 2
+        },
+        {
+          "q": "umami-pixels-api",
+          "n": 2
+        },
+        {
+          "q": "unlimit-authorization-api",
+          "n": 2
+        },
+        {
+          "q": "usdf-fi-agent-files-api",
+          "n": 2
+        },
+        {
+          "q": "usedby-ai-peers-api",
+          "n": 2
+        },
+        {
+          "q": "usedby-ai-usedby-api-api",
+          "n": 2
+        },
+        {
+          "q": "usemeridian-us-dashboard-api",
+          "n": 2
+        },
+        {
+          "q": "v3-news-signals-api",
+          "n": 2
+        },
+        {
+          "q": "vaaya-ai-cloro-api",
+          "n": 2
+        },
+        {
+          "q": "vaaya-ai-courtlistener-api",
+          "n": 2
+        },
+        {
+          "q": "vaheroesph-com-system-api",
+          "n": 2
+        },
+        {
+          "q": "vardic-dev-companies-api",
+          "n": 2
+        },
+        {
+          "q": "varg-ai-presets-api",
+          "n": 2
+        },
+        {
+          "q": "vectorsolutions-sites-api",
+          "n": 2
+        },
+        {
+          "q": "vehicle-databases-auth-api",
+          "n": 2
+        },
+        {
+          "q": "vehicle-databases-windshield-option-api",
+          "n": 2
+        },
+        {
+          "q": "vehicle-databases-ymmt-specifications-v3-option-api",
+          "n": 2
+        },
+        {
+          "q": "vextorium-com-earthquakes-api",
+          "n": 2
+        },
+        {
+          "q": "vextorium-com-perps-api",
+          "n": 2
+        },
+        {
+          "q": "vextorium-com-wikipedia-api",
+          "n": 2
+        },
+        {
+          "q": "vibebrowser-app-interactions-api",
+          "n": 2
+        },
+        {
+          "q": "vibebrowser-app-vector-store-files-api",
+          "n": 2
+        },
+        {
+          "q": "vicp-registry-org-pdf-api",
+          "n": 2
+        },
+        {
+          "q": "vicp-registry-org-sitemap-xml-api",
+          "n": 2
+        },
+        {
+          "q": "vilix-ai-feature-requests-api",
+          "n": 2
+        },
+        {
+          "q": "visitelsewhere-com-map-api",
+          "n": 2
+        },
+        {
+          "q": "visor-vin-search-api",
+          "n": 2
+        },
+        {
+          "q": "vmotif-com-workflows-api",
+          "n": 2
+        },
+        {
+          "q": "voicecheap-ai-webhooks-api",
+          "n": 2
+        },
+        {
+          "q": "vruum-ai-tasks-api",
+          "n": 2
+        },
+        {
+          "q": "vstudiodigital-com-mervext-api",
+          "n": 2
+        },
+        {
+          "q": "wagyu-xyz-activity-api",
+          "n": 2
+        },
+        {
+          "q": "wavix-com-cart-api",
+          "n": 2
+        },
+        {
+          "q": "waymark-network-search-api",
+          "n": 2
+        }
+      ],
+      "upgrade_demand": [
+        {
+          "resource": "stats",
+          "n": 11
+        },
+        {
+          "resource": "guide",
+          "n": 8
+        }
+      ],
+      "by_tier": {
+        "free": 7637,
+        "site": 11874,
+        "internal": 309
+      },
+      "by_surface": {
+        "api": 19476,
+        "mcp": 344
+      }
     }
   ]
 }
