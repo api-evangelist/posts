@@ -112,6 +112,7 @@
   "yarnhen": "https://yarnhen.com/p/p_eiSKDCNf80reF0p8"
  },
  "/2026/10/26/shipping-the-shape-of-the-answer/": {
+  "yawplet": "https://yawplet.com/p/p_mJ1SYrJHXOsTwu9p",
   "yarnhen": "https://yarnhen.com/p/p_PGJ1sByT91y_szoF"
  },
  "/2026/10/26/start-with-the-flow-not-the-agent/": {
@@ -1066,7 +1067,8 @@
   "yarnhen": "https://yarnhen.com/p/p_dmuuY9I-D_h4PDn4"
  },
  "/2026/12/15/the-new-york-times-is-shutting-down-its-public-apis/": {
-  "yawplet": "https://yawplet.com/p/p_uGNkr2pUqnFlqqWS"
+  "yawplet": "https://yawplet.com/p/p_uGNkr2pUqnFlqqWS",
+  "yarnhen": "https://yarnhen.com/p/p_ruhMeX3KjYFG6uGo"
  },
  "/2026/12/15/who-owns-the-price-table/": {
   "yawplet": "https://yawplet.com/p/p_Odta2dFYVjb4cv2h",
@@ -1443,5 +1445,37 @@
  "/2026/12/28/regulation-watch-week-53-2026/": {
   "yawplet": "https://yawplet.com/p/p_8TegI4bA44mn2wAi",
   "yarnhen": "https://yarnhen.com/p/p_r_tcNujTktkLiCc_"
+ },
+ "/2026/12/29/agent-identity-in-the-wild-the-id-jag-early-movers/": {
+  "yawplet": "https://yawplet.com/p/p_92EBHhUDl_vUg9zJ",
+  "yarnhen": "https://yarnhen.com/p/p_rLEwfkf6YFvln2Xq"
+ },
+ "/2026/12/29/an-agent-reads-your-api-design-literally/": {
+  "yawplet": "https://yawplet.com/p/p_xiLEOctwvrtpfgwl",
+  "yarnhen": "https://yarnhen.com/p/p_mZXS56bNYGdrDXiD"
+ },
+ "/2026/12/29/one-linter-across-the-api-mcp-and-agent-skills-lifecycle/": {
+  "yawplet": "https://yawplet.com/p/p_goLPIxuGxH5RFNBr",
+  "yarnhen": "https://yarnhen.com/p/p_uRMCR-x5TOQqfJcg"
+ },
+ "/2026/12/29/the-modern-api-pricing-baseline/": {
+  "yawplet": "https://yawplet.com/p/p_Sq1mjaboFlOQveHC",
+  "yarnhen": "https://yarnhen.com/p/p_EVmpK64pWlrGlYmT"
+ },
+ "/2026/12/29/tokens-that-expire/": {
+  "yawplet": "https://yawplet.com/p/p_eD6KLBiyWmH-FPyC",
+  "yarnhen": "https://yarnhen.com/p/p_emyvHHqO21qvS_tS"
+ },
+ "/2026/12/29/trace-every-api-operation-to-its-mcp-tool-and-agent-skill/": {
+  "yawplet": "https://yawplet.com/p/p_VYMdeU2yL-KUG6ed",
+  "yarnhen": "https://yarnhen.com/p/p_sikQpZdDvDEBsUlg"
+ },
+ "/2026/12/29/what-the-agent-reads-before-it-calls-your-tool/": {
+  "yawplet": "https://yawplet.com/p/p_kBIVrjnEWJEHvhwv",
+  "yarnhen": "https://yarnhen.com/p/p_N-t8S1OA2QekWI3x"
+ },
+ "/2026/12/29/workload-authorization-grant-measured-at-four/": {
+  "yawplet": "https://yawplet.com/p/p_Qh6XWrWKNceOsJT1",
+  "yarnhen": "https://yarnhen.com/p/p_hqPfFtuwdfI144P4"
  }
 }
