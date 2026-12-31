@@ -1,0 +1,13 @@
+{%- comment -%} Other posts in the same `series:`. Jekyll leaves future-dated posts out of site.posts, so a
+post joins the list on the build after its date and nothing links to a page that is not live yet. {%- endcomment -%}
+{%- assign series_posts = site.posts | where: "series", page.series | sort: "date" -%}
+{%- if series_posts.size > 1 -%}
+<div class="border rounded p-3 my-4">
+  <h2 class="h5">{{ page.series }}: the series</h2>
+  <ol class="mb-0">
+    {%- for p in series_posts %}
+    <li>{% if p.url == page.url %}<strong>{{ p.title }}</strong> (this post){% else %}<a href="{{ p.url }}">{{ p.title }}</a>{% endif %}</li>
+    {%- endfor %}
+  </ol>
+</div>
+{%- endif -%}

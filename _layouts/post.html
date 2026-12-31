@@ -33,6 +33,7 @@ layout: default
 
       <div class="post-body">
         {{ content }}
+        {% if page.series %}{% include series.html %}{% endif %}
         {% include agent-sites-links.html %}
 
         {%- comment -%}
