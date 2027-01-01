@@ -3,7 +3,7 @@ published: true
 layout: post
 title: "Which Agents Get In Is the Next API Access Fight"
 image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/which-agents-get-in-is-the-next-api-access-fight.png
-date: 2027-01-04 16:00:00 +0000
+date: 2027-01-08 16:00:00 +0000
 author: Kin Lane
 tags:
   - Agents
