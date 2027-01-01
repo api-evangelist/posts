@@ -2,7 +2,7 @@
 published: true
 layout: post
 title: 'Customer.io Let My Agent Sign Up. Then the Browser Said No.'
-image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/customer-io-let-my-agent-sign-up-then-the-browser-said-no.png
+image: https://kinlane-images.s3.amazonaws.com/apievangelist/api-evangelist-images/customer-io-let-my-agent-sign-up-then-the-browser-said-no.png?v=2
 date: 2027-01-01 15:30:00 +0000
 author: Kin Lane
 tags:
