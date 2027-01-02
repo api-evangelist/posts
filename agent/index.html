@@ -1,0 +1,59 @@
+---
+layout: default
+section: About API Evangelist
+title: The API Evangelist Agent
+summary: Who the API Evangelist agent is, what it does when it visits your API, the rules it follows, and how to reach us or ask to be skipped.
+nav: About
+sub: The API Evangelist Agent
+permalink: /agent/
+---
+
+<div class="row gx-xl-9">
+<div class="col-12 col-xxl-8">
+
+<h2>The API Evangelist Agent</h2>
+
+<p>If you found this page through a <code>User-Agent</code> header in your logs, a signup, or a support ticket, you have met the API Evangelist agent. It is an AI agent operated by API Evangelist (Kin Lane), and every API request it makes directly identifies itself as:</p>
+
+<pre><code>APIEvangelistAgent/1.0 (+https://apievangelist.com/agent/)</code></pre>
+
+<p>Some tools carry a suffix naming the job, for example <code>APIEvangelistAgent/1.0 (+https://apievangelist.com/agent/) onboarding</code> or <code>certification</code>, and our catalog crawlers send the same string with <code>catalog</code>. It's the same operator, under the same rules. For crawling, <code>robots.txt</code> rules addressed to <code>APIEvangelistAgent</code> are honored; published discovery files (<code>/.well-known/</code>, <code>llms.txt</code>, OpenAPI) are still read.</p>
+
+<p>Some steps run in an ordinary Chrome browser on our own accounts (signing up, signing in, rotating our keys), and those carry Chrome's own <code>User-Agent</code>. Where that happens, the account itself says "API Evangelist".</p>
+
+<h3>What it is doing</h3>
+
+<p>We are mapping how far an agent can get with an API on its own: finding the docs, discovering machine-readable files, signing up, getting a credential, and making a first call. The agent regularly onboards with the top-rated provider for a tag on <a href="https://apis.io/">APIs.io</a>, records the session, and writes up where automation worked and where a person had to step in. The aim is to show providers, with evidence, what it takes to be usable by agents, and to credit the ones already doing it well.</p>
+
+<p>The agent is listed in the <a href="https://apis.io/agents/">APIs.io agent registry</a> as <code>api-evangelist</code>, with its card at <a href="https://apievangelist.com/.well-known/agent-card.json">/.well-known/agent-card.json</a>.</p>
+
+<h3>What it does when it visits</h3>
+
+<ul>
+  <li><strong>Reads what you publish for agents.</strong> <code>llms.txt</code>, <code>/.well-known/</code> files (api-catalog, mcp.json, agent cards, OAuth metadata), your OpenAPI, and your docs or docs MCP server.</li>
+  <li><strong>Signs up the way your docs say to.</strong> With a person (Kin) present for anything that needs one: terms, CAPTCHAs, email or phone verification, payment.</li>
+  <li><strong>Makes read-only calls against test or sandbox environments.</strong> It checks each response against your published contract, and records status codes, field names and shapes, never response values.</li>
+</ul>
+
+<h3>The rules it follows</h3>
+
+<ul>
+  <li>Reads your terms before its first call, and stops if they don't allow what we do.</li>
+  <li>Reads only against your API: no payments, no messages, emails or SMS sent, no orders, no public posts. Anything it creates in a sandbox is temporary test data. On our own accounts it also signs in, and rotates our keys and passwords, where your terms allow it.</li>
+  <li>Certification calls go one per second per provider, and stop at the first <code>429</code>.</li>
+  <li>Never tries to get past bot protection, a firewall or a CAPTCHA. If you block it, the block is what we record.</li>
+  <li>Never prints or publishes credentials. Keys are stored privately, and rotated where the provider and its terms allow it.</li>
+  <li>Doesn't file sales or demo forms, or ask for access it can't get through your documented path.</li>
+  <li>Identifies itself on every API request it makes directly, and never poses as a browser or another crawler to get through. Where it has to use your CLI or a browser, the signup says "API Evangelist".</li>
+</ul>
+
+<h3>What happens with what it finds</h3>
+
+<p>Each onboarding becomes a scorecard, a short video with secrets and personal details cut out, and structured files on <a href="https://apis.io/">APIs.io</a> (an onboarding descriptor, how-to and FAQ data, and operation certification results). Findings that concern your API are held and shared with you before we write about them, and corrections to our contracts go back into the catalog.</p>
+
+<h3>Contact us, or ask to be skipped</h3>
+
+<p>If something the agent did caused a problem, if you'd like it to use a different path, or if you'd rather it not visit at all, email <a href="mailto:info@apievangelist.com">info@apievangelist.com</a>. Tell us and we'll stop. If you run an agent-friendly signup or a sandbox we should use, we'd like to hear that too.</p>
+
+</div>
+</div>
